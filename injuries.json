@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-11-28T07:47:36.054Z",
-  "count": 100,
+  "updatedAt": "2026-11-28T17:32:04.357Z",
+  "count": 99,
   "players": [
     {
       "name": "Jock Landale",
@@ -37,12 +37,17 @@
     {
       "name": "Moritz Wagner",
       "team": "BKN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Nolan Traore",
       "team": "BKN",
       "status": "Out"
+    },
+    {
+      "name": "Michael Ajayi",
+      "team": "CHA",
+      "status": "Day-To-Day"
     },
     {
       "name": "Grayson Allen",
@@ -125,12 +130,12 @@
       "status": "Out"
     },
     {
-      "name": "Duncan Robinson",
+      "name": "Cade Cunningham",
       "team": "DET",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Cade Cunningham",
+      "name": "Duncan Robinson",
       "team": "DET",
       "status": "Out"
     },
@@ -152,7 +157,7 @@
     {
       "name": "Gui Santos",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Stephen Curry",
@@ -180,12 +185,12 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "T.J. McConnell",
+      "name": "Tyrese Haliburton",
       "team": "IND",
       "status": "Out"
     },
     {
-      "name": "Tyrese Haliburton",
+      "name": "T.J. McConnell",
       "team": "IND",
       "status": "Out"
     },
@@ -197,7 +202,7 @@
     {
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Bradley Beal",
@@ -212,7 +217,7 @@
     {
       "name": "Isaiah Stewart",
       "team": "MEM",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Scotty Pippen Jr.",
@@ -242,12 +247,12 @@
     {
       "name": "Kasparas Jakucionis",
       "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "LaMelo Ball",
       "team": "MIN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Donte DiVincenzo",
@@ -335,11 +340,6 @@
       "status": "Out"
     },
     {
-      "name": "Colin Castleton",
-      "team": "ORL",
-      "status": "Out"
-    },
-    {
       "name": "Kevin Porter Jr.",
       "team": "ORL",
       "status": "Out"
@@ -370,17 +370,17 @@
       "status": "Out"
     },
     {
+      "name": "Dean Wade",
+      "team": "PHI",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Joel Embiid",
       "team": "PHI",
       "status": "Out"
     },
     {
       "name": "LeBron James",
-      "team": "PHI",
-      "status": "Out"
-    },
-    {
-      "name": "Dean Wade",
       "team": "PHI",
       "status": "Out"
     },
@@ -402,7 +402,7 @@
     {
       "name": "Damian Lillard",
       "team": "POR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Chris Youngblood",
@@ -452,15 +452,10 @@
     {
       "name": "Ja'Kobe Walter",
       "team": "TOR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kawhi Leonard",
-      "team": "TOR",
-      "status": "Out"
-    },
-    {
-      "name": "Nate Bittle",
       "team": "TOR",
       "status": "Out"
     },
@@ -472,7 +467,7 @@
     {
       "name": "Mo Bamba",
       "team": "UTA",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Lauri Markkanen",
