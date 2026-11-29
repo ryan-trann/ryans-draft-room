@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-11-29T07:26:18.736Z",
-  "count": 112,
+  "updatedAt": "2026-11-29T17:51:02.320Z",
+  "count": 113,
   "players": [
     {
       "name": "Jock Landale",
@@ -37,7 +37,7 @@
     {
       "name": "Moritz Wagner",
       "team": "BKN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Nolan Traore",
@@ -90,14 +90,14 @@
       "status": "Out"
     },
     {
-      "name": "Caleb Martin",
+      "name": "Kyrie Irving",
       "team": "DAL",
       "status": "Day-To-Day"
     },
     {
-      "name": "Kyrie Irving",
+      "name": "Caleb Martin",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tobi Lawal",
@@ -120,17 +120,17 @@
       "status": "Out"
     },
     {
+      "name": "Jalen Duren",
+      "team": "DET",
+      "status": "Out"
+    },
+    {
       "name": "Duncan Robinson",
       "team": "DET",
       "status": "Out"
     },
     {
       "name": "Cade Cunningham",
-      "team": "DET",
-      "status": "Out"
-    },
-    {
-      "name": "Jalen Duren",
       "team": "DET",
       "status": "Out"
     },
@@ -210,12 +210,12 @@
       "status": "Out"
     },
     {
-      "name": "Isaiah Stewart",
+      "name": "Zach Edey",
       "team": "MEM",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
-      "name": "Zach Edey",
+      "name": "Isaiah Stewart",
       "team": "MEM",
       "status": "Day-To-Day"
     },
@@ -270,6 +270,11 @@
       "status": "Day-To-Day"
     },
     {
+      "name": "Rocco Zikarsky",
+      "team": "MIN",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Rudy Gobert",
       "team": "MIN",
       "status": "Day-To-Day"
@@ -310,6 +315,16 @@
       "status": "Out"
     },
     {
+      "name": "Miles McBride",
+      "team": "NYK",
+      "status": "Out"
+    },
+    {
+      "name": "OG Anunoby",
+      "team": "NYK",
+      "status": "Out"
+    },
+    {
       "name": "Andre Drummond",
       "team": "NYK",
       "status": "Out"
@@ -323,16 +338,6 @@
       "name": "Josh Hart",
       "team": "NYK",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Miles McBride",
-      "team": "NYK",
-      "status": "Out"
-    },
-    {
-      "name": "OG Anunoby",
-      "team": "NYK",
-      "status": "Out"
     },
     {
       "name": "Jaylin Williams",
