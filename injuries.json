@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-04T09:40:45.649Z",
+  "updatedAt": "2026-12-04T20:50:08.004Z",
   "count": 101,
   "players": [
     {
@@ -157,7 +157,7 @@
     {
       "name": "Quenton Jackson",
       "team": "IND",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "T.J. McConnell",
@@ -305,6 +305,11 @@
       "status": "Day-To-Day"
     },
     {
+      "name": "Andre Drummond",
+      "team": "NYK",
+      "status": "Out"
+    },
+    {
       "name": "Karl-Anthony Towns",
       "team": "NYK",
       "status": "Day-To-Day"
@@ -313,11 +318,6 @@
       "name": "Jordan Clarkson",
       "team": "NYK",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Andre Drummond",
-      "team": "NYK",
-      "status": "Out"
     },
     {
       "name": "Ajay Mitchell",
@@ -430,12 +430,12 @@
       "status": "Out"
     },
     {
-      "name": "Jayden Quaintance",
+      "name": "Tobias Harris",
       "team": "SAS",
       "status": "Out"
     },
     {
-      "name": "Tobias Harris",
+      "name": "Jayden Quaintance",
       "team": "SAS",
       "status": "Out"
     },
