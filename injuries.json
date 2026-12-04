@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-03T17:17:46.791Z",
-  "count": 107,
+  "updatedAt": "2026-12-04T09:40:45.649Z",
+  "count": 101,
   "players": [
     {
       "name": "Asa Newell",
@@ -45,11 +45,6 @@
       "status": "Out"
     },
     {
-      "name": "Leonard Miller",
-      "team": "CHI",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Norman Powell",
       "team": "CHI",
       "status": "Out"
@@ -58,11 +53,6 @@
       "name": "Caleb Wilson",
       "team": "CHI",
       "status": "Out"
-    },
-    {
-      "name": "James Harden",
-      "team": "CLE",
-      "status": "Day-To-Day"
     },
     {
       "name": "Norchad Omier",
@@ -250,6 +240,11 @@
       "status": "Out"
     },
     {
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Kasparas Jakucionis",
       "team": "MIL",
       "status": "Out"
@@ -375,21 +370,6 @@
       "status": "Out"
     },
     {
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Dominick Barlow",
-      "team": "PHI",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "LeBron James",
-      "team": "PHI",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Dean Wade",
       "team": "PHI",
       "status": "Out"
@@ -415,14 +395,9 @@
       "status": "Out"
     },
     {
-      "name": "Chris Youngblood",
-      "team": "POR",
-      "status": "Out"
-    },
-    {
       "name": "Robert Williams III",
       "team": "POR",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Yang Hansen",
@@ -455,17 +430,12 @@
       "status": "Out"
     },
     {
-      "name": "Stephon Castle",
-      "team": "SAS",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Tobias Harris",
+      "name": "Jayden Quaintance",
       "team": "SAS",
       "status": "Out"
     },
     {
-      "name": "Jayden Quaintance",
+      "name": "Tobias Harris",
       "team": "SAS",
       "status": "Out"
     },
@@ -502,7 +472,7 @@
     {
       "name": "Josh Green",
       "team": "UTA",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Svi Mykhailiuk",
