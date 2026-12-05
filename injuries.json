@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-05T11:56:39.107Z",
-  "count": 100,
+  "updatedAt": "2026-12-05T20:28:57.905Z",
+  "count": 96,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -105,11 +105,6 @@
       "status": "Out"
     },
     {
-      "name": "Ebuka Okorie",
-      "team": "DET",
-      "status": "Out"
-    },
-    {
       "name": "Cade Cunningham",
       "team": "DET",
       "status": "Out"
@@ -156,11 +151,6 @@
     },
     {
       "name": "Tyrese Haliburton",
-      "team": "IND",
-      "status": "Out"
-    },
-    {
-      "name": "Johnny Furphy",
       "team": "IND",
       "status": "Out"
     },
@@ -275,6 +265,11 @@
       "status": "Out"
     },
     {
+      "name": "Jalen Green",
+      "team": "NOP",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Herbert Jones",
       "team": "NOP",
       "status": "Day-To-Day"
@@ -285,13 +280,18 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Jalen Green",
+      "name": "Julian Reese",
       "team": "NOP",
       "status": "Day-To-Day"
     },
     {
-      "name": "Julian Reese",
-      "team": "NOP",
+      "name": "Jordan Clarkson",
+      "team": "NYK",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Karl-Anthony Towns",
+      "team": "NYK",
       "status": "Day-To-Day"
     },
     {
@@ -300,12 +300,7 @@
       "status": "Out"
     },
     {
-      "name": "Karl-Anthony Towns",
-      "team": "NYK",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Jordan Clarkson",
+      "name": "Jaden Akins",
       "team": "NYK",
       "status": "Day-To-Day"
     },
@@ -340,12 +335,12 @@
       "status": "Out"
     },
     {
-      "name": "Paolo Banchero",
+      "name": "Izaiyah Nelson",
       "team": "ORL",
       "status": "Out"
     },
     {
-      "name": "Izaiyah Nelson",
+      "name": "Noah Penda",
       "team": "ORL",
       "status": "Out"
     },
@@ -355,7 +350,7 @@
       "status": "Out"
     },
     {
-      "name": "Noah Penda",
+      "name": "Paolo Banchero",
       "team": "ORL",
       "status": "Out"
     },
@@ -435,34 +430,19 @@
       "status": "Out"
     },
     {
+      "name": "RJ Barrett",
+      "team": "TOR",
+      "status": "Out"
+    },
+    {
       "name": "Kawhi Leonard",
       "team": "TOR",
       "status": "Out"
     },
     {
-      "name": "Collin Murray-Boyles",
-      "team": "TOR",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Immanuel Quickley",
-      "team": "TOR",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "RJ Barrett",
-      "team": "TOR",
-      "status": "Out"
     },
     {
       "name": "Josh Green",
