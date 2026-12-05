@@ -1,9 +1,14 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-04T20:50:08.004Z",
-  "count": 101,
+  "updatedAt": "2026-12-05T02:54:20.213Z",
+  "count": 100,
   "players": [
+    {
+      "name": "Luguentz Dort",
+      "team": "ATL",
+      "status": "Out"
+    },
     {
       "name": "Asa Newell",
       "team": "ATL",
@@ -72,15 +77,10 @@
     {
       "name": "Marcus Sasser",
       "team": "DAL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Caleb Martin",
-      "team": "DAL",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Tobi Lawal",
       "team": "DAL",
       "status": "Out"
     },
@@ -105,7 +105,7 @@
       "status": "Out"
     },
     {
-      "name": "Jalen Duren",
+      "name": "Ebuka Okorie",
       "team": "DET",
       "status": "Out"
     },
@@ -115,7 +115,7 @@
       "status": "Out"
     },
     {
-      "name": "Ebuka Okorie",
+      "name": "Jalen Duren",
       "team": "DET",
       "status": "Out"
     },
@@ -145,16 +145,6 @@
       "status": "Out"
     },
     {
-      "name": "Fred VanVleet",
-      "team": "HOU",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Isaiah Crawford",
-      "team": "HOU",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Quenton Jackson",
       "team": "IND",
       "status": "Out"
@@ -180,6 +170,11 @@
       "status": "Out"
     },
     {
+      "name": "Yanic Konan Niederhauser",
+      "team": "LAC",
+      "status": "Out"
+    },
+    {
       "name": "Darius Garland",
       "team": "LAC",
       "status": "Day-To-Day"
@@ -193,11 +188,6 @@
       "name": "Rui Hachimura",
       "team": "LAC",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Yanic Konan Niederhauser",
-      "team": "LAC",
-      "status": "Out"
     },
     {
       "name": "Bradley Beal",
@@ -395,14 +385,19 @@
       "status": "Out"
     },
     {
+      "name": "Yang Hansen",
+      "team": "POR",
+      "status": "Out"
+    },
+    {
       "name": "Robert Williams III",
       "team": "POR",
       "status": "Out"
     },
     {
-      "name": "Yang Hansen",
+      "name": "Jrue Holiday",
       "team": "POR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Damian Lillard",
@@ -440,6 +435,11 @@
       "status": "Out"
     },
     {
+      "name": "Kawhi Leonard",
+      "team": "TOR",
+      "status": "Out"
+    },
+    {
       "name": "Collin Murray-Boyles",
       "team": "TOR",
       "status": "Day-To-Day"
@@ -458,11 +458,6 @@
       "name": "Immanuel Quickley",
       "team": "TOR",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Kawhi Leonard",
-      "team": "TOR",
-      "status": "Out"
     },
     {
       "name": "RJ Barrett",
