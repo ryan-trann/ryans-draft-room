@@ -1,13 +1,13 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-05T02:54:20.213Z",
+  "updatedAt": "2026-12-05T11:56:39.107Z",
   "count": 100,
   "players": [
     {
       "name": "Luguentz Dort",
       "team": "ATL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Asa Newell",
