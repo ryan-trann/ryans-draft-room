@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-06T02:20:36.513Z",
-  "count": 92,
+  "updatedAt": "2026-12-06T11:53:18.509Z",
+  "count": 93,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -108,6 +108,11 @@
       "name": "Spencer Jones",
       "team": "DEN",
       "status": "Out"
+    },
+    {
+      "name": "Paul Reed",
+      "team": "DET",
+      "status": "Day-To-Day"
     },
     {
       "name": "Javonte Green",
