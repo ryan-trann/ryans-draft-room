@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-06T11:53:18.509Z",
+  "updatedAt": "2026-12-06T20:30:16.013Z",
   "count": 93,
   "players": [
     {
@@ -60,6 +60,11 @@
       "status": "Out"
     },
     {
+      "name": "Meleek Thomas",
+      "team": "CLE",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Jarrett Allen",
       "team": "CLE",
       "status": "Day-To-Day"
@@ -82,7 +87,7 @@
     {
       "name": "Marcus Sasser",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Caleb Martin",
@@ -110,14 +115,14 @@
       "status": "Out"
     },
     {
-      "name": "Paul Reed",
+      "name": "Javonte Green",
       "team": "DET",
       "status": "Day-To-Day"
     },
     {
-      "name": "Javonte Green",
+      "name": "Paul Reed",
       "team": "DET",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Cade Cunningham",
@@ -153,16 +158,6 @@
       "name": "Jimmy Butler III",
       "team": "GSW",
       "status": "Out"
-    },
-    {
-      "name": "Tari Eason",
-      "team": "HOU",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Isaiah Crawford",
-      "team": "HOU",
-      "status": "Day-To-Day"
     },
     {
       "name": "Quenton Jackson",
@@ -238,6 +233,11 @@
       "name": "Myles Turner",
       "team": "MIL",
       "status": "Out"
+    },
+    {
+      "name": "Jaden McDaniels",
+      "team": "MIN",
+      "status": "Day-To-Day"
     },
     {
       "name": "LaMelo Ball",
@@ -367,7 +367,7 @@
     {
       "name": "Jrue Holiday",
       "team": "POR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Yang Hansen",
@@ -447,7 +447,7 @@
     {
       "name": "Deandre Ayton",
       "team": "WAS",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Tristan Vukcevic",
