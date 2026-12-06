@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-05T20:28:57.905Z",
-  "count": 96,
+  "updatedAt": "2026-12-06T02:20:36.513Z",
+  "count": 92,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -60,6 +60,11 @@
       "status": "Out"
     },
     {
+      "name": "Jarrett Allen",
+      "team": "CLE",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Norchad Omier",
       "team": "CLE",
       "status": "Out"
@@ -105,6 +110,11 @@
       "status": "Out"
     },
     {
+      "name": "Javonte Green",
+      "team": "DET",
+      "status": "Out"
+    },
+    {
       "name": "Cade Cunningham",
       "team": "DET",
       "status": "Out"
@@ -140,6 +150,16 @@
       "status": "Out"
     },
     {
+      "name": "Tari Eason",
+      "team": "HOU",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Isaiah Crawford",
+      "team": "HOU",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Quenton Jackson",
       "team": "IND",
       "status": "Out"
@@ -165,21 +185,6 @@
       "status": "Out"
     },
     {
-      "name": "Darius Garland",
-      "team": "LAC",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Brandon Ingram",
-      "team": "LAC",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Rui Hachimura",
-      "team": "LAC",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Bradley Beal",
       "team": "LAC",
       "status": "Out"
@@ -188,11 +193,6 @@
       "name": "Jordan Miller",
       "team": "LAC",
       "status": "Out"
-    },
-    {
-      "name": "Matisse Thybulle",
-      "team": "LAL",
-      "status": "Day-To-Day"
     },
     {
       "name": "Scotty Pippen Jr.",
@@ -230,19 +230,9 @@
       "status": "Out"
     },
     {
-      "name": "Cormac Ryan",
-      "team": "MIL",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Myles Turner",
       "team": "MIL",
       "status": "Out"
-    },
-    {
-      "name": "Rudy Gobert",
-      "team": "MIN",
-      "status": "Day-To-Day"
     },
     {
       "name": "LaMelo Ball",
@@ -287,26 +277,16 @@
     {
       "name": "Jordan Clarkson",
       "team": "NYK",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Karl-Anthony Towns",
-      "team": "NYK",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Andre Drummond",
-      "team": "NYK",
       "status": "Out"
+    },
+    {
+      "name": "OG Anunoby",
+      "team": "NYK",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jaden Akins",
       "team": "NYK",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Ajay Mitchell",
-      "team": "OKC",
       "status": "Day-To-Day"
     },
     {
@@ -380,19 +360,14 @@
       "status": "Out"
     },
     {
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "status": "Out"
+    },
+    {
       "name": "Yang Hansen",
       "team": "POR",
       "status": "Out"
-    },
-    {
-      "name": "Robert Williams III",
-      "team": "POR",
-      "status": "Out"
-    },
-    {
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "status": "Day-To-Day"
     },
     {
       "name": "Damian Lillard",
@@ -445,12 +420,12 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Josh Green",
+      "name": "Svi Mykhailiuk",
       "team": "UTA",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
-      "name": "Svi Mykhailiuk",
+      "name": "Josh Green",
       "team": "UTA",
       "status": "Out"
     },
@@ -463,6 +438,11 @@
       "name": "Jaren Jackson Jr.",
       "team": "UTA",
       "status": "Out"
+    },
+    {
+      "name": "Deandre Ayton",
+      "team": "WAS",
+      "status": "Day-To-Day"
     },
     {
       "name": "Tristan Vukcevic",
