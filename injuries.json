@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-06T20:30:16.013Z",
-  "count": 93,
+  "updatedAt": "2026-12-07T02:32:30.203Z",
+  "count": 91,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -30,6 +30,11 @@
       "status": "Out"
     },
     {
+      "name": "Egor Demin",
+      "team": "BKN",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Moritz Wagner",
       "team": "BKN",
       "status": "Out"
@@ -40,9 +45,9 @@
       "status": "Out"
     },
     {
-      "name": "Dennis Schroder",
+      "name": "Coby White",
       "team": "CHA",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kon Knueppel",
@@ -62,12 +67,7 @@
     {
       "name": "Meleek Thomas",
       "team": "CLE",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Jarrett Allen",
-      "team": "CLE",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Norchad Omier",
@@ -160,17 +160,12 @@
       "status": "Out"
     },
     {
-      "name": "Quenton Jackson",
+      "name": "Johnny Furphy",
       "team": "IND",
       "status": "Out"
     },
     {
-      "name": "T.J. McConnell",
-      "team": "IND",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Tyrese Haliburton",
+      "name": "Quenton Jackson",
       "team": "IND",
       "status": "Out"
     },
@@ -225,9 +220,9 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "status": "Out"
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "status": "Day-To-Day"
     },
     {
       "name": "Myles Turner",
@@ -237,7 +232,7 @@
     {
       "name": "Jaden McDaniels",
       "team": "MIN",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "LaMelo Ball",
@@ -260,17 +255,12 @@
       "status": "Out"
     },
     {
-      "name": "Jalen Green",
-      "team": "NOP",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Herbert Jones",
-      "team": "NOP",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Bennedict Mathurin",
+      "team": "NOP",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Karlo Matkovic",
       "team": "NOP",
       "status": "Day-To-Day"
     },
@@ -280,14 +270,14 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Jordan Clarkson",
+      "name": "OG Anunoby",
       "team": "NYK",
       "status": "Out"
     },
     {
-      "name": "OG Anunoby",
+      "name": "Jordan Clarkson",
       "team": "NYK",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Jaden Akins",
@@ -410,6 +400,11 @@
       "status": "Out"
     },
     {
+      "name": "Trayce Jackson-Davis",
+      "team": "TOR",
+      "status": "Out"
+    },
+    {
       "name": "RJ Barrett",
       "team": "TOR",
       "status": "Out"
@@ -418,11 +413,6 @@
       "name": "Kawhi Leonard",
       "team": "TOR",
       "status": "Out"
-    },
-    {
-      "name": "Trayce Jackson-Davis",
-      "team": "TOR",
-      "status": "Day-To-Day"
     },
     {
       "name": "Svi Mykhailiuk",
