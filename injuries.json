@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-07T02:32:30.203Z",
+  "updatedAt": "2026-12-07T13:23:44.863Z",
   "count": 91,
   "players": [
     {
@@ -67,7 +67,7 @@
     {
       "name": "Meleek Thomas",
       "team": "CLE",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Norchad Omier",
@@ -232,7 +232,7 @@
     {
       "name": "Jaden McDaniels",
       "team": "MIN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "LaMelo Ball",
@@ -272,7 +272,7 @@
     {
       "name": "OG Anunoby",
       "team": "NYK",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Jordan Clarkson",
@@ -437,7 +437,7 @@
     {
       "name": "Deandre Ayton",
       "team": "WAS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tristan Vukcevic",
