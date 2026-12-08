@@ -1,13 +1,13 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-07T13:23:44.863Z",
-  "count": 91,
+  "updatedAt": "2026-12-08T04:23:22.306Z",
+  "count": 93,
   "players": [
     {
       "name": "Luguentz Dort",
       "team": "ATL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Asa Newell",
@@ -30,11 +30,6 @@
       "status": "Out"
     },
     {
-      "name": "Egor Demin",
-      "team": "BKN",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Moritz Wagner",
       "team": "BKN",
       "status": "Out"
@@ -45,13 +40,13 @@
       "status": "Out"
     },
     {
-      "name": "Coby White",
-      "team": "CHA",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Kon Knueppel",
       "team": "CHA",
+      "status": "Out"
+    },
+    {
+      "name": "Josh Giddey",
+      "team": "CHI",
       "status": "Out"
     },
     {
@@ -85,6 +80,11 @@
       "status": "Out"
     },
     {
+      "name": "Dereck Lively II",
+      "team": "DAL",
+      "status": "Out"
+    },
+    {
       "name": "Marcus Sasser",
       "team": "DAL",
       "status": "Day-To-Day"
@@ -100,14 +100,14 @@
       "status": "Out"
     },
     {
-      "name": "Dereck Lively II",
+      "name": "Sergio de Larrea",
       "team": "DAL",
       "status": "Out"
     },
     {
-      "name": "Sergio de Larrea",
-      "team": "DAL",
-      "status": "Out"
+      "name": "Jamal Murray",
+      "team": "DEN",
+      "status": "Day-To-Day"
     },
     {
       "name": "Spencer Jones",
@@ -140,7 +140,7 @@
       "status": "Out"
     },
     {
-      "name": "Stephen Curry",
+      "name": "Gary Payton II",
       "team": "GSW",
       "status": "Out"
     },
@@ -190,17 +190,27 @@
       "status": "Out"
     },
     {
+      "name": "Cedric Coward",
+      "team": "MEM",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jerami Grant",
+      "team": "MEM",
+      "status": "Out"
+    },
+    {
       "name": "Scotty Pippen Jr.",
       "team": "MEM",
       "status": "Out"
     },
     {
-      "name": "Cameron Boozer",
+      "name": "Ty Jerome",
       "team": "MEM",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Jerami Grant",
+      "name": "Cameron Boozer",
       "team": "MEM",
       "status": "Out"
     },
@@ -215,18 +225,28 @@
       "status": "Out"
     },
     {
-      "name": "Pelle Larsson",
+      "name": "Giannis Antetokounmpo",
       "team": "MIA",
       "status": "Day-To-Day"
     },
     {
-      "name": "Giannis Antetokounmpo",
+      "name": "Klay Thompson",
       "team": "MIA",
       "status": "Day-To-Day"
     },
     {
       "name": "Myles Turner",
       "team": "MIL",
+      "status": "Out"
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "team": "MIN",
+      "status": "Out"
+    },
+    {
+      "name": "Jaylen Clark",
+      "team": "MIN",
       "status": "Out"
     },
     {
@@ -240,33 +260,28 @@
       "status": "Out"
     },
     {
-      "name": "Jaylen Clark",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
-      "name": "Donte DiVincenzo",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
       "name": "Anthony Edwards",
       "team": "MIN",
       "status": "Out"
     },
     {
-      "name": "Bennedict Mathurin",
-      "team": "NOP",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Karlo Matkovic",
       "team": "NOP",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "team": "NOP",
+      "status": "Out"
     },
     {
       "name": "Julian Reese",
       "team": "NOP",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Dalton Knecht",
+      "team": "NYK",
       "status": "Day-To-Day"
     },
     {
@@ -278,11 +293,6 @@
       "name": "Jordan Clarkson",
       "team": "NYK",
       "status": "Out"
-    },
-    {
-      "name": "Jaden Akins",
-      "team": "NYK",
-      "status": "Day-To-Day"
     },
     {
       "name": "Jaylin Williams",
@@ -400,12 +410,12 @@
       "status": "Out"
     },
     {
-      "name": "Trayce Jackson-Davis",
+      "name": "RJ Barrett",
       "team": "TOR",
       "status": "Out"
     },
     {
-      "name": "RJ Barrett",
+      "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "Out"
     },
