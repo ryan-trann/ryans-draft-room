@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-08T04:23:22.306Z",
-  "count": 93,
+  "updatedAt": "2026-12-08T18:24:26.677Z",
+  "count": 94,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -47,7 +47,7 @@
     {
       "name": "Josh Giddey",
       "team": "CHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Norman Powell",
@@ -142,7 +142,7 @@
     {
       "name": "Gary Payton II",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kristaps Porzingis",
@@ -190,6 +190,11 @@
       "status": "Out"
     },
     {
+      "name": "Ty Jerome",
+      "team": "MEM",
+      "status": "Out"
+    },
+    {
       "name": "Cedric Coward",
       "team": "MEM",
       "status": "Day-To-Day"
@@ -203,11 +208,6 @@
       "name": "Scotty Pippen Jr.",
       "team": "MEM",
       "status": "Out"
-    },
-    {
-      "name": "Ty Jerome",
-      "team": "MEM",
-      "status": "Day-To-Day"
     },
     {
       "name": "Cameron Boozer",
@@ -267,12 +267,12 @@
     {
       "name": "Karlo Matkovic",
       "team": "NOP",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Bennedict Mathurin",
       "team": "NOP",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Julian Reese",
@@ -397,6 +397,11 @@
     {
       "name": "Ben Simmons",
       "team": "SAC",
+      "status": "Out"
+    },
+    {
+      "name": "Luke Kornet",
+      "team": "SAS",
       "status": "Out"
     },
     {
