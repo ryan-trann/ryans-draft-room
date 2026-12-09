@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-09T05:44:20.480Z",
-  "count": 96,
+  "updatedAt": "2026-12-09T20:56:55.433Z",
+  "count": 94,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -48,11 +48,6 @@
       "name": "Josh Giddey",
       "team": "CHI",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Norman Powell",
-      "team": "CHI",
-      "status": "Out"
     },
     {
       "name": "Caleb Wilson",
@@ -225,12 +220,12 @@
       "status": "Out"
     },
     {
-      "name": "Giannis Antetokounmpo",
+      "name": "Klay Thompson",
       "team": "MIA",
       "status": "Day-To-Day"
     },
     {
-      "name": "Klay Thompson",
+      "name": "Giannis Antetokounmpo",
       "team": "MIA",
       "status": "Day-To-Day"
     },
@@ -280,6 +275,11 @@
       "status": "Day-To-Day"
     },
     {
+      "name": "Jordan Clarkson",
+      "team": "NYK",
+      "status": "Out"
+    },
+    {
       "name": "OG Anunoby",
       "team": "NYK",
       "status": "Day-To-Day"
@@ -288,11 +288,6 @@
       "name": "Dalton Knecht",
       "team": "NYK",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Jordan Clarkson",
-      "team": "NYK",
-      "status": "Out"
     },
     {
       "name": "Jaylin Williams",
@@ -340,23 +335,18 @@
       "status": "Out"
     },
     {
-      "name": "Dean Wade",
+      "name": "Jaylen Brown",
       "team": "PHI",
       "status": "Out"
     },
     {
-      "name": "Jaylen Brown",
+      "name": "Dean Wade",
       "team": "PHI",
       "status": "Out"
     },
     {
       "name": "Ariel Hukporti",
       "team": "PHI",
-      "status": "Out"
-    },
-    {
-      "name": "Dejounte Murray",
-      "team": "PHX",
       "status": "Out"
     },
     {
@@ -425,17 +415,17 @@
       "status": "Out"
     },
     {
+      "name": "Kawhi Leonard",
+      "team": "TOR",
+      "status": "Out"
+    },
+    {
       "name": "RJ Barrett",
       "team": "TOR",
       "status": "Out"
     },
     {
       "name": "Trayce Jackson-Davis",
-      "team": "TOR",
-      "status": "Out"
-    },
-    {
-      "name": "Kawhi Leonard",
       "team": "TOR",
       "status": "Out"
     },
