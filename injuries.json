@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-08T18:24:26.677Z",
-  "count": 94,
+  "updatedAt": "2026-12-09T05:44:20.480Z",
+  "count": 96,
   "players": [
     {
       "name": "Luguentz Dort",
@@ -190,22 +190,22 @@
       "status": "Out"
     },
     {
-      "name": "Ty Jerome",
-      "team": "MEM",
-      "status": "Out"
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "status": "Day-To-Day"
     },
     {
-      "name": "Cedric Coward",
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Ty Jerome",
       "team": "MEM",
       "status": "Day-To-Day"
     },
     {
       "name": "Jerami Grant",
-      "team": "MEM",
-      "status": "Out"
-    },
-    {
-      "name": "Scotty Pippen Jr.",
       "team": "MEM",
       "status": "Out"
     },
@@ -280,12 +280,12 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Dalton Knecht",
+      "name": "OG Anunoby",
       "team": "NYK",
       "status": "Day-To-Day"
     },
     {
-      "name": "OG Anunoby",
+      "name": "Dalton Knecht",
       "team": "NYK",
       "status": "Day-To-Day"
     },
@@ -402,7 +402,17 @@
     {
       "name": "Luke Kornet",
       "team": "SAS",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Keldon Johnson",
+      "team": "SAS",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Dylan Harper",
+      "team": "SAS",
+      "status": "Day-To-Day"
     },
     {
       "name": "Tobias Harris",
@@ -430,22 +440,22 @@
       "status": "Out"
     },
     {
-      "name": "Svi Mykhailiuk",
-      "team": "UTA",
-      "status": "Out"
-    },
-    {
-      "name": "Josh Green",
-      "team": "UTA",
-      "status": "Out"
-    },
-    {
       "name": "Lauri Markkanen",
       "team": "UTA",
       "status": "Out"
     },
     {
       "name": "Jaren Jackson Jr.",
+      "team": "UTA",
+      "status": "Out"
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "team": "UTA",
+      "status": "Out"
+    },
+    {
+      "name": "Josh Green",
       "team": "UTA",
       "status": "Out"
     },
