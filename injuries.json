@@ -1,9 +1,14 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-11T05:52:28.497Z",
-  "count": 87,
+  "updatedAt": "2026-12-11T23:29:29.199Z",
+  "count": 90,
   "players": [
+    {
+      "name": "Mouhamed Gueye",
+      "team": "ATL",
+      "status": "Out"
+    },
     {
       "name": "Luguentz Dort",
       "team": "ATL",
@@ -16,11 +21,6 @@
     },
     {
       "name": "CJ McCollum",
-      "team": "ATL",
-      "status": "Out"
-    },
-    {
-      "name": "Mouhamed Gueye",
       "team": "ATL",
       "status": "Out"
     },
@@ -55,12 +55,12 @@
       "status": "Out"
     },
     {
-      "name": "Meleek Thomas",
+      "name": "Craig Porter Jr.",
       "team": "CLE",
       "status": "Day-To-Day"
     },
     {
-      "name": "Craig Porter Jr.",
+      "name": "Meleek Thomas",
       "team": "CLE",
       "status": "Day-To-Day"
     },
@@ -95,6 +95,11 @@
       "status": "Out"
     },
     {
+      "name": "Jalen Duren",
+      "team": "DET",
+      "status": "Out"
+    },
+    {
       "name": "Paul Reed",
       "team": "DET",
       "status": "Day-To-Day"
@@ -110,11 +115,6 @@
       "status": "Out"
     },
     {
-      "name": "Jalen Duren",
-      "team": "DET",
-      "status": "Out"
-    },
-    {
       "name": "Taurean Prince",
       "team": "DET",
       "status": "Out"
@@ -122,12 +122,17 @@
     {
       "name": "De'Anthony Melton",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Charles Bassey",
+      "team": "GSW",
+      "status": "Day-To-Day"
     },
     {
       "name": "Draymond Green",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Moses Moody",
@@ -172,15 +177,10 @@
     {
       "name": "Luka Doncic",
       "team": "LAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Ty Jerome",
-      "team": "MEM",
-      "status": "Out"
-    },
-    {
-      "name": "Jerami Grant",
       "team": "MEM",
       "status": "Out"
     },
@@ -200,9 +200,19 @@
       "status": "Out"
     },
     {
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Gary Trent Jr.",
       "team": "MIL",
       "status": "Day-To-Day"
+    },
+    {
+      "name": "Kyle Kuzma",
+      "team": "MIL",
+      "status": "Out"
     },
     {
       "name": "Myles Turner",
@@ -212,7 +222,7 @@
     {
       "name": "Joan Beringer",
       "team": "MIN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Jaylen Clark",
@@ -250,7 +260,7 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "OG Anunoby",
+      "name": "Miles McBride",
       "team": "NYK",
       "status": "Out"
     },
@@ -260,7 +270,7 @@
       "status": "Out"
     },
     {
-      "name": "Dalton Knecht",
+      "name": "OG Anunoby",
       "team": "NYK",
       "status": "Day-To-Day"
     },
@@ -288,6 +298,11 @@
       "name": "Chet Holmgren",
       "team": "OKC",
       "status": "Out"
+    },
+    {
+      "name": "Alex Morales",
+      "team": "ORL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Izaiyah Nelson",
@@ -327,7 +342,7 @@
     {
       "name": "Luke Kennard",
       "team": "PHX",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Mark Williams",
@@ -365,16 +380,6 @@
       "status": "Out"
     },
     {
-      "name": "Luke Kornet",
-      "team": "SAS",
-      "status": "Out"
-    },
-    {
-      "name": "Tobias Harris",
-      "team": "SAS",
-      "status": "Out"
-    },
-    {
       "name": "Dylan Harper",
       "team": "SAS",
       "status": "Day-To-Day"
@@ -383,6 +388,16 @@
       "name": "Victor Wembanyama",
       "team": "SAS",
       "status": "Day-To-Day"
+    },
+    {
+      "name": "Luke Kornet",
+      "team": "SAS",
+      "status": "Out"
+    },
+    {
+      "name": "Tobias Harris",
+      "team": "SAS",
+      "status": "Out"
     },
     {
       "name": "Keldon Johnson",
