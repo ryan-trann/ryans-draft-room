@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-11T23:29:29.199Z",
+  "updatedAt": "2026-12-12T14:47:26.382Z",
   "count": 90,
   "players": [
     {
@@ -352,7 +352,7 @@
     {
       "name": "Jrue Holiday",
       "team": "POR",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Damian Lillard",
@@ -380,12 +380,7 @@
       "status": "Out"
     },
     {
-      "name": "Dylan Harper",
-      "team": "SAS",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Victor Wembanyama",
+      "name": "De'Aaron Fox",
       "team": "SAS",
       "status": "Day-To-Day"
     },
@@ -423,6 +418,11 @@
       "name": "Svi Mykhailiuk",
       "team": "UTA",
       "status": "Out"
+    },
+    {
+      "name": "Jusuf Nurkic",
+      "team": "UTA",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jaren Jackson Jr.",
