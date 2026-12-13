@@ -1,9 +1,14 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-12T14:47:26.382Z",
-  "count": 90,
+  "updatedAt": "2026-12-13T05:57:18.344Z",
+  "count": 91,
   "players": [
+    {
+      "name": "Jalen Johnson",
+      "team": "ATL",
+      "status": "Out"
+    },
     {
       "name": "Mouhamed Gueye",
       "team": "ATL",
@@ -30,9 +35,19 @@
       "status": "Out"
     },
     {
+      "name": "Paul George",
+      "team": "BOS",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Neemias Queta",
+      "team": "BOS",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Grant Nelson",
       "team": "BKN",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Moritz Wagner",
@@ -50,19 +65,19 @@
       "status": "Out"
     },
     {
-      "name": "Caleb Wilson",
+      "name": "Leonard Miller",
+      "team": "CHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Norman Powell",
       "team": "CHI",
       "status": "Out"
     },
     {
-      "name": "Craig Porter Jr.",
-      "team": "CLE",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Meleek Thomas",
-      "team": "CLE",
-      "status": "Day-To-Day"
+      "name": "Caleb Wilson",
+      "team": "CHI",
+      "status": "Out"
     },
     {
       "name": "Norchad Omier",
@@ -73,6 +88,11 @@
       "name": "Nae'Qwan Tomlin",
       "team": "CLE",
       "status": "Out"
+    },
+    {
+      "name": "Kyrie Irving",
+      "team": "DAL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Dereck Lively II",
@@ -95,19 +115,19 @@
       "status": "Out"
     },
     {
-      "name": "Jalen Duren",
+      "name": "Paul Reed",
       "team": "DET",
       "status": "Out"
     },
     {
-      "name": "Paul Reed",
-      "team": "DET",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Javonte Green",
       "team": "DET",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "name": "Jalen Duren",
+      "team": "DET",
+      "status": "Out"
     },
     {
       "name": "Cade Cunningham",
@@ -120,19 +140,9 @@
       "status": "Out"
     },
     {
-      "name": "De'Anthony Melton",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Charles Bassey",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Draymond Green",
       "team": "GSW",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Moses Moody",
@@ -148,6 +158,11 @@
       "name": "Kristaps Porzingis",
       "team": "GSW",
       "status": "Out"
+    },
+    {
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "status": "Day-To-Day"
     },
     {
       "name": "Quenton Jackson",
@@ -202,12 +217,12 @@
     {
       "name": "Pelle Larsson",
       "team": "MIA",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Gary Trent Jr.",
       "team": "MIL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Kyle Kuzma",
@@ -222,10 +237,15 @@
     {
       "name": "Joan Beringer",
       "team": "MIN",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Jaylen Clark",
+      "team": "MIN",
+      "status": "Out"
+    },
+    {
+      "name": "Terrence Shannon Jr.",
       "team": "MIN",
       "status": "Out"
     },
@@ -255,11 +275,6 @@
       "status": "Out"
     },
     {
-      "name": "Julian Reese",
-      "team": "NOP",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Miles McBride",
       "team": "NYK",
       "status": "Out"
@@ -267,16 +282,6 @@
     {
       "name": "Jordan Clarkson",
       "team": "NYK",
-      "status": "Out"
-    },
-    {
-      "name": "OG Anunoby",
-      "team": "NYK",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Jaylin Williams",
-      "team": "OKC",
       "status": "Out"
     },
     {
@@ -300,9 +305,14 @@
       "status": "Out"
     },
     {
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "status": "Out"
+    },
+    {
       "name": "Alex Morales",
       "team": "ORL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Izaiyah Nelson",
@@ -342,7 +352,7 @@
     {
       "name": "Luke Kennard",
       "team": "PHX",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Mark Williams",
@@ -350,12 +360,12 @@
       "status": "Out"
     },
     {
-      "name": "Jrue Holiday",
+      "name": "Damian Lillard",
       "team": "POR",
       "status": "Out"
     },
     {
-      "name": "Damian Lillard",
+      "name": "Jrue Holiday",
       "team": "POR",
       "status": "Out"
     },
@@ -370,9 +380,9 @@
       "status": "Out"
     },
     {
-      "name": "Zach LaVine",
+      "name": "Keegan Murray",
       "team": "SAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Ben Simmons",
@@ -382,12 +392,17 @@
     {
       "name": "De'Aaron Fox",
       "team": "SAS",
+      "status": "Out"
+    },
+    {
+      "name": "Dylan Harper",
+      "team": "SAS",
       "status": "Day-To-Day"
     },
     {
-      "name": "Luke Kornet",
+      "name": "Victor Wembanyama",
       "team": "SAS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tobias Harris",
@@ -405,6 +420,11 @@
       "status": "Out"
     },
     {
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Kawhi Leonard",
       "team": "TOR",
       "status": "Out"
@@ -413,16 +433,6 @@
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "Out"
-    },
-    {
-      "name": "Svi Mykhailiuk",
-      "team": "UTA",
-      "status": "Out"
-    },
-    {
-      "name": "Jusuf Nurkic",
-      "team": "UTA",
-      "status": "Day-To-Day"
     },
     {
       "name": "Jaren Jackson Jr.",
@@ -438,11 +448,6 @@
       "name": "Tristan Vukcevic",
       "team": "WAS",
       "status": "Out"
-    },
-    {
-      "name": "Felix Okpara",
-      "team": "WAS",
-      "status": "Suspension"
     },
     {
       "name": "Justin Champagnie",
