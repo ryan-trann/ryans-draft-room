@@ -1,13 +1,13 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-13T05:57:18.344Z",
-  "count": 91,
+  "updatedAt": "2026-12-13T21:34:12.237Z",
+  "count": 95,
   "players": [
     {
       "name": "Jalen Johnson",
       "team": "ATL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Mouhamed Gueye",
@@ -35,14 +35,19 @@
       "status": "Out"
     },
     {
-      "name": "Paul George",
-      "team": "BOS",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Neemias Queta",
       "team": "BOS",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "name": "Paul George",
+      "team": "BOS",
+      "status": "Out"
+    },
+    {
+      "name": "Payton Pritchard",
+      "team": "BOS",
+      "status": "Out"
     },
     {
       "name": "Grant Nelson",
@@ -67,7 +72,7 @@
     {
       "name": "Leonard Miller",
       "team": "CHI",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Norman Powell",
@@ -88,6 +93,11 @@
       "name": "Nae'Qwan Tomlin",
       "team": "CLE",
       "status": "Out"
+    },
+    {
+      "name": "Jett Howard",
+      "team": "DAL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Kyrie Irving",
@@ -162,7 +172,12 @@
     {
       "name": "Tyrese Haliburton",
       "team": "IND",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "status": "Out"
     },
     {
       "name": "Quenton Jackson",
@@ -285,6 +300,11 @@
       "status": "Out"
     },
     {
+      "name": "Isaiah Hartenstein",
+      "team": "OKC",
+      "status": "Out"
+    },
+    {
       "name": "Jalen Williams",
       "team": "OKC",
       "status": "Out"
@@ -307,7 +327,7 @@
     {
       "name": "Franz Wagner",
       "team": "ORL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Alex Morales",
@@ -422,7 +442,7 @@
     {
       "name": "Collin Murray-Boyles",
       "team": "TOR",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Kawhi Leonard",
