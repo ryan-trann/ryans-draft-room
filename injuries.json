@@ -1,21 +1,21 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-13T21:34:12.237Z",
-  "count": 95,
+  "updatedAt": "2026-12-14T14:03:35.828Z",
+  "count": 96,
   "players": [
     {
-      "name": "Jalen Johnson",
-      "team": "ATL",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Mouhamed Gueye",
+      "name": "Luguentz Dort",
       "team": "ATL",
       "status": "Out"
     },
     {
-      "name": "Luguentz Dort",
+      "name": "Jalen Johnson",
+      "team": "ATL",
+      "status": "Out"
+    },
+    {
+      "name": "Mouhamed Gueye",
       "team": "ATL",
       "status": "Out"
     },
@@ -95,12 +95,22 @@
       "status": "Out"
     },
     {
-      "name": "Jett Howard",
+      "name": "Kyrie Irving",
       "team": "DAL",
       "status": "Day-To-Day"
     },
     {
-      "name": "Kyrie Irving",
+      "name": "Moussa Cisse",
+      "team": "DAL",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Sergio de Larrea",
+      "team": "DAL",
+      "status": "Out"
+    },
+    {
+      "name": "Jett Howard",
       "team": "DAL",
       "status": "Day-To-Day"
     },
@@ -111,11 +121,6 @@
     },
     {
       "name": "Tarik Biberovic",
-      "team": "DAL",
-      "status": "Out"
-    },
-    {
-      "name": "Sergio de Larrea",
       "team": "DAL",
       "status": "Out"
     },
@@ -150,9 +155,14 @@
       "status": "Out"
     },
     {
+      "name": "Gary Payton II",
+      "team": "GSW",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Draymond Green",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Moses Moody",
@@ -171,11 +181,6 @@
     },
     {
       "name": "Tyrese Haliburton",
-      "team": "IND",
-      "status": "Out"
-    },
-    {
-      "name": "Johnny Furphy",
       "team": "IND",
       "status": "Out"
     },
@@ -207,7 +212,7 @@
     {
       "name": "Luka Doncic",
       "team": "LAL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Ty Jerome",
@@ -232,17 +237,17 @@
     {
       "name": "Pelle Larsson",
       "team": "MIA",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Gary Trent Jr.",
       "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kyle Kuzma",
       "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Myles Turner",
@@ -250,22 +255,22 @@
       "status": "Out"
     },
     {
+      "name": "Terrence Shannon Jr.",
+      "team": "MIN",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Joan Beringer",
+      "team": "MIN",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "LaMelo Ball",
       "team": "MIN",
       "status": "Out"
     },
     {
       "name": "Jaylen Clark",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
-      "name": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
-      "name": "LaMelo Ball",
       "team": "MIN",
       "status": "Out"
     },
@@ -280,14 +285,19 @@
       "status": "Out"
     },
     {
+      "name": "Bennedict Mathurin",
+      "team": "NOP",
+      "status": "Out"
+    },
+    {
       "name": "Karlo Matkovic",
       "team": "NOP",
       "status": "Out"
     },
     {
-      "name": "Bennedict Mathurin",
-      "team": "NOP",
-      "status": "Out"
+      "name": "Jalen Brunson",
+      "team": "NYK",
+      "status": "Day-To-Day"
     },
     {
       "name": "Miles McBride",
@@ -327,11 +337,6 @@
     {
       "name": "Franz Wagner",
       "team": "ORL",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Alex Morales",
-      "team": "ORL",
       "status": "Out"
     },
     {
@@ -355,12 +360,17 @@
       "status": "Out"
     },
     {
-      "name": "Dean Wade",
+      "name": "Dominick Barlow",
+      "team": "PHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jaylen Brown",
       "team": "PHI",
       "status": "Out"
     },
     {
-      "name": "Jaylen Brown",
+      "name": "Dean Wade",
       "team": "PHI",
       "status": "Out"
     },
@@ -373,6 +383,11 @@
       "name": "Luke Kennard",
       "team": "PHX",
       "status": "Out"
+    },
+    {
+      "name": "Khaman Maluach",
+      "team": "PHX",
+      "status": "Day-To-Day"
     },
     {
       "name": "Mark Williams",
@@ -402,7 +417,7 @@
     {
       "name": "Keegan Murray",
       "team": "SAC",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Ben Simmons",
@@ -410,22 +425,12 @@
       "status": "Out"
     },
     {
-      "name": "De'Aaron Fox",
+      "name": "Dylan Harper",
       "team": "SAS",
       "status": "Out"
     },
     {
-      "name": "Dylan Harper",
-      "team": "SAS",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Victor Wembanyama",
-      "team": "SAS",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Tobias Harris",
+      "name": "De'Aaron Fox",
       "team": "SAS",
       "status": "Out"
     },
@@ -445,11 +450,6 @@
       "status": "Out"
     },
     {
-      "name": "Kawhi Leonard",
-      "team": "TOR",
-      "status": "Out"
-    },
-    {
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "Out"
@@ -463,6 +463,11 @@
       "name": "Josh Green",
       "team": "UTA",
       "status": "Out"
+    },
+    {
+      "name": "Kyshawn George",
+      "team": "WAS",
+      "status": "Day-To-Day"
     },
     {
       "name": "Tristan Vukcevic",
