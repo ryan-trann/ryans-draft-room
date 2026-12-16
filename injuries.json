@@ -1,9 +1,14 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-16T05:56:34.834Z",
-  "count": 99,
+  "updatedAt": "2026-12-16T17:13:40.888Z",
+  "count": 100,
   "players": [
+    {
+      "name": "Mouhamed Gueye",
+      "team": "ATL",
+      "status": "Out"
+    },
     {
       "name": "CJ McCollum",
       "team": "ATL",
@@ -11,11 +16,6 @@
     },
     {
       "name": "Jalen Johnson",
-      "team": "ATL",
-      "status": "Out"
-    },
-    {
-      "name": "Mouhamed Gueye",
       "team": "ATL",
       "status": "Out"
     },
@@ -135,6 +135,11 @@
       "status": "Out"
     },
     {
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Draymond Green",
       "team": "GSW",
       "status": "Day-To-Day"
@@ -235,9 +240,9 @@
       "status": "Out"
     },
     {
-      "name": "Nikola Jovic",
-      "team": "MIA",
-      "status": "Day-To-Day"
+      "name": "Kasparas Jakucionis",
+      "team": "MIL",
+      "status": "Out"
     },
     {
       "name": "Nate Ament",
@@ -430,14 +435,14 @@
       "status": "Out"
     },
     {
-      "name": "Dylan Harper",
-      "team": "SAS",
-      "status": "Out"
-    },
-    {
       "name": "Luke Kornet",
       "team": "SAS",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Dylan Harper",
+      "team": "SAS",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jayden Quaintance",
