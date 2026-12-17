@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-17T00:03:47.499Z",
-  "count": 100,
+  "updatedAt": "2026-12-17T05:51:22.699Z",
+  "count": 101,
   "players": [
     {
       "name": "Mouhamed Gueye",
@@ -27,6 +27,11 @@
     {
       "name": "Henri Veesaar",
       "team": "ATL",
+      "status": "Out"
+    },
+    {
+      "name": "Payton Pritchard",
+      "team": "BOS",
       "status": "Out"
     },
     {
@@ -150,8 +155,8 @@
       "status": "Out"
     },
     {
-      "name": "Alperen Sengun",
-      "team": "HOU",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
       "status": "Day-To-Day"
     },
     {
@@ -185,19 +190,19 @@
       "status": "Out"
     },
     {
+      "name": "Cameron Carr",
+      "team": "LAL",
+      "status": "Out"
+    },
+    {
       "name": "Bronny James",
       "team": "LAL",
       "status": "Out"
     },
     {
-      "name": "Luka Doncic",
-      "team": "LAL",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Quinten Post",
       "team": "MEM",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Karim Lopez",
@@ -230,14 +235,14 @@
       "status": "Out"
     },
     {
-      "name": "Nate Ament",
+      "name": "Kyle Kuzma",
       "team": "MIL",
       "status": "Out"
     },
     {
-      "name": "Kyle Kuzma",
+      "name": "Nate Ament",
       "team": "MIL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Kasparas Jakucionis",
@@ -255,22 +260,17 @@
       "status": "Out"
     },
     {
+      "name": "Bones Hyland",
+      "team": "MIN",
+      "status": "Out"
+    },
+    {
       "name": "Terrence Shannon Jr.",
       "team": "MIN",
       "status": "Out"
     },
     {
-      "name": "Bones Hyland",
-      "team": "MIN",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Joan Beringer",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
-      "name": "Jaylen Clark",
       "team": "MIN",
       "status": "Out"
     },
@@ -315,9 +315,14 @@
       "status": "Out"
     },
     {
-      "name": "Isaiah Hartenstein",
+      "name": "Alex Caruso",
       "team": "OKC",
       "status": "Day-To-Day"
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "team": "OKC",
+      "status": "Out"
     },
     {
       "name": "Jalen Williams",
