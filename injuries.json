@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-17T05:51:22.699Z",
-  "count": 101,
+  "updatedAt": "2026-12-17T13:02:55.299Z",
+  "count": 102,
   "players": [
     {
       "name": "Mouhamed Gueye",
@@ -68,6 +68,11 @@
       "name": "Nae'Qwan Tomlin",
       "team": "CLE",
       "status": "Out"
+    },
+    {
+      "name": "Kyrie Irving",
+      "team": "DAL",
+      "status": "Day-To-Day"
     },
     {
       "name": "P.J. Washington",
