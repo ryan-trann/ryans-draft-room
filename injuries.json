@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-18T09:35:25.562Z",
-  "count": 110,
+  "updatedAt": "2026-12-18T17:42:50.096Z",
+  "count": 111,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -45,9 +45,9 @@
       "status": "Out"
     },
     {
-      "name": "Moritz Wagner",
+      "name": "Egor Demin",
       "team": "BKN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Nolan Traore",
@@ -357,15 +357,15 @@
     {
       "name": "Mohamed Diawara",
       "team": "NYK",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Jordan Clarkson",
-      "team": "NYK",
       "status": "Out"
     },
     {
       "name": "Miles McBride",
+      "team": "NYK",
+      "status": "Out"
+    },
+    {
+      "name": "Jordan Clarkson",
       "team": "NYK",
       "status": "Out"
     },
@@ -393,6 +393,11 @@
       "name": "Chet Holmgren",
       "team": "OKC",
       "status": "Out"
+    },
+    {
+      "name": "Wendell Carter Jr.",
+      "team": "ORL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Noah Penda",
