@@ -1,9 +1,14 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-18T00:34:14.514Z",
-  "count": 109,
+  "updatedAt": "2026-12-18T09:35:25.562Z",
+  "count": 110,
   "players": [
+    {
+      "name": "Aaron Wiggins",
+      "team": "ATL",
+      "status": "Day-To-Day"
+    },
     {
       "name": "Mouhamed Gueye",
       "team": "ATL",
@@ -77,20 +82,20 @@
     {
       "name": "Tobi Lawal",
       "team": "DAL",
-      "status": "Out"
-    },
-    {
-      "name": "Sergio de Larrea",
-      "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Jett Howard",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kyrie Irving",
+      "team": "DAL",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Sergio de Larrea",
       "team": "DAL",
       "status": "Out"
     },
@@ -110,19 +115,19 @@
       "status": "Out"
     },
     {
-      "name": "Rui Hachimura",
-      "team": "DEN",
-      "status": "Out"
-    },
-    {
       "name": "Derrick Jones Jr.",
       "team": "DEN",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Rui Hachimura",
+      "team": "DEN",
+      "status": "Day-To-Day"
     },
     {
       "name": "Kris Dunn",
       "team": "DEN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Spencer Jones",
@@ -190,12 +195,12 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Johnny Furphy",
+      "name": "Tyrese Haliburton",
       "team": "IND",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Tyrese Haliburton",
+      "name": "Johnny Furphy",
       "team": "IND",
       "status": "Out"
     },
@@ -417,7 +422,7 @@
     {
       "name": "Jabari Walker",
       "team": "PHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Ariel Hukporti",
