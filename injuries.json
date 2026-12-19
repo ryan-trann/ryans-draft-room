@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-19T17:04:06.297Z",
-  "count": 116,
+  "updatedAt": "2026-12-19T21:17:35.963Z",
+  "count": 119,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -45,11 +45,6 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Egor Demin",
-      "team": "BKN",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Nolan Traore",
       "team": "BKN",
       "status": "Out"
@@ -65,7 +60,32 @@
       "status": "Out"
     },
     {
+      "name": "Norman Powell",
+      "team": "CHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Patrick Williams",
+      "team": "CHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jalen Smith",
+      "team": "CHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Tre Jones",
+      "team": "CHI",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Noa Essengue",
+      "team": "CHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Josh Giddey",
       "team": "CHI",
       "status": "Day-To-Day"
     },
@@ -80,17 +100,17 @@
       "status": "Out"
     },
     {
-      "name": "Jett Howard",
-      "team": "DAL",
-      "status": "Out"
-    },
-    {
       "name": "Sergio de Larrea",
       "team": "DAL",
       "status": "Out"
     },
     {
       "name": "Tarik Biberovic",
+      "team": "DAL",
+      "status": "Out"
+    },
+    {
+      "name": "Jett Howard",
       "team": "DAL",
       "status": "Out"
     },
@@ -110,24 +130,9 @@
       "status": "Out"
     },
     {
-      "name": "Derrick Jones Jr.",
-      "team": "DEN",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Rui Hachimura",
-      "team": "DEN",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Trevon Brazile",
       "team": "DEN",
       "status": "Out"
-    },
-    {
-      "name": "Kris Dunn",
-      "team": "DEN",
-      "status": "Day-To-Day"
     },
     {
       "name": "Jalen Duren",
@@ -235,12 +240,22 @@
       "status": "Out"
     },
     {
+      "name": "Adou Thiero",
+      "team": "LAL",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Matisse Thybulle",
       "team": "LAL",
       "status": "Day-To-Day"
     },
     {
       "name": "Bronny James",
+      "team": "LAL",
+      "status": "Out"
+    },
+    {
+      "name": "Luka Doncic",
       "team": "LAL",
       "status": "Out"
     },
@@ -375,17 +390,17 @@
       "status": "Out"
     },
     {
+      "name": "Ajay Mitchell",
+      "team": "OKC",
+      "status": "Out"
+    },
+    {
       "name": "Alex Caruso",
       "team": "OKC",
       "status": "Day-To-Day"
     },
     {
       "name": "Jaylin Williams",
-      "team": "OKC",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Ajay Mitchell",
       "team": "OKC",
       "status": "Day-To-Day"
     },
