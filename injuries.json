@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-19T12:05:11.831Z",
+  "updatedAt": "2026-12-19T17:04:06.297Z",
   "count": 116,
   "players": [
     {
