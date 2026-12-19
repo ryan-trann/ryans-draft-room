@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-19T05:11:07.093Z",
-  "count": 117,
+  "updatedAt": "2026-12-19T12:05:11.831Z",
+  "count": 116,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -130,11 +130,6 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Spencer Jones",
-      "team": "DEN",
-      "status": "Out"
-    },
-    {
       "name": "Jalen Duren",
       "team": "DET",
       "status": "Day-To-Day"
@@ -187,7 +182,7 @@
     {
       "name": "Steven Adams",
       "team": "HOU",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tyrese Haliburton",
@@ -210,6 +205,16 @@
       "status": "Out"
     },
     {
+      "name": "Zeke Nnaji",
+      "team": "LAC",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Aaron Gordon",
+      "team": "LAC",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Brandon Ingram",
       "team": "LAC",
       "status": "Day-To-Day"
@@ -218,16 +223,6 @@
       "name": "Isaiah Jackson",
       "team": "LAC",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Aaron Gordon",
-      "team": "LAC",
-      "status": "Out"
-    },
-    {
-      "name": "Zeke Nnaji",
-      "team": "LAC",
-      "status": "Out"
     },
     {
       "name": "Bradley Beal",
@@ -252,7 +247,7 @@
     {
       "name": "Quinten Post",
       "team": "MEM",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Karim Lopez",
@@ -285,29 +280,29 @@
       "status": "Out"
     },
     {
-      "name": "Davion Mitchell",
-      "team": "MIA",
-      "status": "Out"
-    },
-    {
       "name": "Andrew Wiggins",
       "team": "MIA",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Caris LeVert",
-      "team": "MIL",
-      "status": "Out"
+      "name": "Davion Mitchell",
+      "team": "MIA",
+      "status": "Day-To-Day"
     },
     {
       "name": "Tyler Herro",
       "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Nate Ament",
       "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Caris LeVert",
+      "team": "MIL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jaime Jaquez Jr.",
@@ -507,7 +502,7 @@
     {
       "name": "Keegan Murray",
       "team": "SAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Ben Simmons",
