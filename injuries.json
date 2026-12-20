@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-20T12:15:08.850Z",
-  "count": 117,
+  "updatedAt": "2026-12-20T17:21:33.596Z",
+  "count": 119,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -52,12 +52,12 @@
     {
       "name": "Noa Essengue",
       "team": "CHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Jalen Smith",
       "team": "CHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Caleb Wilson",
@@ -68,6 +68,11 @@
       "name": "Nae'Qwan Tomlin",
       "team": "CLE",
       "status": "Out"
+    },
+    {
+      "name": "Kyrie Irving",
+      "team": "DAL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Sergio de Larrea",
@@ -85,11 +90,6 @@
       "status": "Out"
     },
     {
-      "name": "Kyrie Irving",
-      "team": "DAL",
-      "status": "Out"
-    },
-    {
       "name": "P.J. Washington",
       "team": "DAL",
       "status": "Out"
@@ -102,7 +102,7 @@
     {
       "name": "Trevon Brazile",
       "team": "DEN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Javonte Green",
@@ -225,14 +225,19 @@
       "status": "Out"
     },
     {
-      "name": "Matisse Thybulle",
-      "team": "LAL",
-      "status": "Out"
-    },
-    {
       "name": "Adou Thiero",
       "team": "LAL",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Matisse Thybulle",
+      "team": "LAL",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Bronny James",
@@ -240,8 +245,8 @@
       "status": "Out"
     },
     {
-      "name": "Luka Doncic",
-      "team": "LAL",
+      "name": "Cameron Boozer",
+      "team": "MEM",
       "status": "Out"
     },
     {
@@ -251,11 +256,6 @@
     },
     {
       "name": "Quinten Post",
-      "team": "MEM",
-      "status": "Out"
-    },
-    {
-      "name": "Cameron Boozer",
       "team": "MEM",
       "status": "Out"
     },
@@ -412,7 +412,7 @@
     {
       "name": "Goga Bitadze",
       "team": "ORL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Noah Penda",
@@ -438,6 +438,16 @@
       "name": "Izaiyah Nelson",
       "team": "ORL",
       "status": "Out"
+    },
+    {
+      "name": "Dominick Barlow",
+      "team": "PHI",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jabari Walker",
