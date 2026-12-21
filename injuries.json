@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-21T05:39:38.129Z",
+  "updatedAt": "2026-12-21T15:18:32.695Z",
   "count": 109,
   "players": [
     {
@@ -75,6 +75,11 @@
       "status": "Out"
     },
     {
+      "name": "Dereck Lively II",
+      "team": "DAL",
+      "status": "Out"
+    },
+    {
       "name": "Kyrie Irving",
       "team": "DAL",
       "status": "Day-To-Day"
@@ -96,11 +101,6 @@
     },
     {
       "name": "P.J. Washington",
-      "team": "DAL",
-      "status": "Out"
-    },
-    {
-      "name": "Dereck Lively II",
       "team": "DAL",
       "status": "Out"
     },
