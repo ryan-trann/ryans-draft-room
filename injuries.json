@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-21T15:18:32.695Z",
-  "count": 109,
+  "updatedAt": "2026-12-22T00:34:36.093Z",
+  "count": 110,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -37,6 +37,21 @@
     {
       "name": "Neemias Queta",
       "team": "BOS",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "team": "BKN",
+      "status": "Out"
+    },
+    {
+      "name": "Mikel Brown Jr.",
+      "team": "BKN",
+      "status": "Out"
+    },
+    {
+      "name": "Trey Murphy III",
+      "team": "BKN",
       "status": "Out"
     },
     {
@@ -50,16 +65,6 @@
       "status": "Out"
     },
     {
-      "name": "Noa Essengue",
-      "team": "CHI",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Nic Claxton",
-      "team": "CHI",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Jalen Smith",
       "team": "CHI",
       "status": "Out"
@@ -70,19 +75,24 @@
       "status": "Out"
     },
     {
+      "name": "Peyton Watson",
+      "team": "CLE",
+      "status": "Out"
+    },
+    {
       "name": "Nae'Qwan Tomlin",
       "team": "CLE",
+      "status": "Out"
+    },
+    {
+      "name": "Kyrie Irving",
+      "team": "DAL",
       "status": "Out"
     },
     {
       "name": "Dereck Lively II",
       "team": "DAL",
       "status": "Out"
-    },
-    {
-      "name": "Kyrie Irving",
-      "team": "DAL",
-      "status": "Day-To-Day"
     },
     {
       "name": "Sergio de Larrea",
@@ -125,12 +135,12 @@
       "status": "Out"
     },
     {
-      "name": "De'Anthony Melton",
+      "name": "Draymond Green",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Draymond Green",
+      "name": "De'Anthony Melton",
       "team": "GSW",
       "status": "Out"
     },
@@ -150,14 +160,24 @@
       "status": "Out"
     },
     {
+      "name": "Steven Adams",
+      "team": "HOU",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Jabari Smith Jr.",
       "team": "HOU",
       "status": "Day-To-Day"
     },
     {
-      "name": "Steven Adams",
-      "team": "HOU",
-      "status": "Out"
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "status": "Day-To-Day"
     },
     {
       "name": "Braden Smith",
@@ -182,15 +202,10 @@
     {
       "name": "Isaiah Jackson",
       "team": "LAC",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Yanic Konan Niederhauser",
-      "team": "LAC",
       "status": "Out"
     },
     {
-      "name": "Aaron Gordon",
+      "name": "Darius Garland",
       "team": "LAC",
       "status": "Out"
     },
@@ -205,19 +220,14 @@
       "status": "Out"
     },
     {
+      "name": "Adou Thiero",
+      "team": "LAL",
+      "status": "Out"
+    },
+    {
       "name": "Matisse Thybulle",
       "team": "LAL",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Adou Thiero",
-      "team": "LAL",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Cameron Boozer",
-      "team": "MEM",
-      "status": "Out"
     },
     {
       "name": "Karim Lopez",
@@ -250,22 +260,12 @@
       "status": "Out"
     },
     {
-      "name": "Andrew Wiggins",
-      "team": "MIA",
-      "status": "Out"
-    },
-    {
-      "name": "Tyler Herro",
-      "team": "MIL",
-      "status": "Out"
-    },
-    {
       "name": "Caris LeVert",
       "team": "MIL",
       "status": "Out"
     },
     {
-      "name": "Nate Ament",
+      "name": "Kyle Kuzma",
       "team": "MIL",
       "status": "Out"
     },
@@ -275,19 +275,19 @@
       "status": "Out"
     },
     {
+      "name": "Tyler Herro",
+      "team": "MIL",
+      "status": "Out"
+    },
+    {
       "name": "Myles Turner",
       "team": "MIL",
       "status": "Out"
     },
     {
-      "name": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
       "name": "Bones Hyland",
       "team": "MIN",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Anthony Edwards",
@@ -307,7 +307,12 @@
     {
       "name": "Trendon Watford",
       "team": "NOP",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Michael Porter Jr.",
+      "team": "NOP",
+      "status": "Day-To-Day"
     },
     {
       "name": "Bennedict Mathurin",
@@ -320,9 +325,9 @@
       "status": "Out"
     },
     {
-      "name": "AJ Johnson",
-      "team": "NOP",
-      "status": "Day-To-Day"
+      "name": "Jalen Brunson",
+      "team": "NYK",
+      "status": "Out"
     },
     {
       "name": "Miles McBride",
@@ -331,11 +336,6 @@
     },
     {
       "name": "Landry Shamet",
-      "team": "NYK",
-      "status": "Out"
-    },
-    {
-      "name": "Jalen Brunson",
       "team": "NYK",
       "status": "Out"
     },
@@ -350,14 +350,14 @@
       "status": "Out"
     },
     {
-      "name": "Jaylin Williams",
+      "name": "Alex Caruso",
       "team": "OKC",
       "status": "Out"
     },
     {
-      "name": "Alex Caruso",
+      "name": "Jaylin Williams",
       "team": "OKC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Ajay Mitchell",
@@ -385,6 +385,16 @@
       "status": "Out"
     },
     {
+      "name": "Paolo Banchero",
+      "team": "ORL",
+      "status": "Out"
+    },
+    {
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "status": "Out"
+    },
+    {
       "name": "Goga Bitadze",
       "team": "ORL",
       "status": "Out"
@@ -400,16 +410,6 @@
       "status": "Out"
     },
     {
-      "name": "Paolo Banchero",
-      "team": "ORL",
-      "status": "Out"
-    },
-    {
-      "name": "Franz Wagner",
-      "team": "ORL",
-      "status": "Out"
-    },
-    {
       "name": "Izaiyah Nelson",
       "team": "ORL",
       "status": "Out"
@@ -417,7 +417,7 @@
     {
       "name": "Rayan Rupert",
       "team": "PHI",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Joel Embiid",
@@ -425,17 +425,12 @@
       "status": "Out"
     },
     {
-      "name": "Dominick Barlow",
-      "team": "PHI",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Ariel Hukporti",
       "team": "PHI",
       "status": "Out"
     },
     {
-      "name": "Dillon Brooks",
+      "name": "Collin Gillespie",
       "team": "PHX",
       "status": "Out"
     },
@@ -445,7 +440,7 @@
       "status": "Out"
     },
     {
-      "name": "Collin Gillespie",
+      "name": "Dillon Brooks",
       "team": "PHX",
       "status": "Out"
     },
@@ -453,11 +448,6 @@
       "name": "Mark Williams",
       "team": "PHX",
       "status": "Out"
-    },
-    {
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "status": "Day-To-Day"
     },
     {
       "name": "Damian Lillard",
@@ -485,6 +475,16 @@
       "status": "Out"
     },
     {
+      "name": "Devin Vassell",
+      "team": "SAS",
+      "status": "Out"
+    },
+    {
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "status": "Out"
+    },
+    {
       "name": "Jayden Quaintance",
       "team": "SAS",
       "status": "Out"
@@ -500,9 +500,14 @@
       "status": "Out"
     },
     {
-      "name": "Jakob Poeltl",
+      "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "Out"
+    },
+    {
+      "name": "Jakob Poeltl",
+      "team": "TOR",
+      "status": "Day-To-Day"
     },
     {
       "name": "Scottie Barnes",
@@ -511,11 +516,6 @@
     },
     {
       "name": "Kawhi Leonard",
-      "team": "TOR",
-      "status": "Out"
-    },
-    {
-      "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "Out"
     },
@@ -530,9 +530,14 @@
       "status": "Out"
     },
     {
+      "name": "Will Riley",
+      "team": "WAS",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Tre Johnson",
       "team": "WAS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tristan Vukcevic",
