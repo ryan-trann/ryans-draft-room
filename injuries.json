@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-22T00:34:36.093Z",
-  "count": 110,
+  "updatedAt": "2026-12-22T10:12:20.260Z",
+  "count": 112,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -85,12 +85,12 @@
       "status": "Out"
     },
     {
-      "name": "Kyrie Irving",
+      "name": "Naji Marshall",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Dereck Lively II",
+      "name": "Jett Howard",
       "team": "DAL",
       "status": "Out"
     },
@@ -105,7 +105,12 @@
       "status": "Out"
     },
     {
-      "name": "Jett Howard",
+      "name": "Kyrie Irving",
+      "team": "DAL",
+      "status": "Out"
+    },
+    {
+      "name": "Dereck Lively II",
       "team": "DAL",
       "status": "Out"
     },
@@ -135,7 +140,7 @@
       "status": "Out"
     },
     {
-      "name": "Draymond Green",
+      "name": "Gary Payton II",
       "team": "GSW",
       "status": "Day-To-Day"
     },
@@ -143,6 +148,16 @@
       "name": "De'Anthony Melton",
       "team": "GSW",
       "status": "Out"
+    },
+    {
+      "name": "Al Horford",
+      "team": "GSW",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Draymond Green",
+      "team": "GSW",
+      "status": "Day-To-Day"
     },
     {
       "name": "Moses Moody",
@@ -170,14 +185,9 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Johnny Furphy",
-      "team": "IND",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "T.J. McConnell",
       "team": "IND",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Braden Smith",
@@ -225,8 +235,8 @@
       "status": "Out"
     },
     {
-      "name": "Matisse Thybulle",
-      "team": "LAL",
+      "name": "Jaylen Wells",
+      "team": "MEM",
       "status": "Day-To-Day"
     },
     {
@@ -303,16 +313,6 @@
       "name": "Joan Beringer",
       "team": "MIN",
       "status": "Out"
-    },
-    {
-      "name": "Trendon Watford",
-      "team": "NOP",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Michael Porter Jr.",
-      "team": "NOP",
-      "status": "Day-To-Day"
     },
     {
       "name": "Bennedict Mathurin",
@@ -447,6 +447,16 @@
     {
       "name": "Mark Williams",
       "team": "PHX",
+      "status": "Out"
+    },
+    {
+      "name": "Robert Williams III",
+      "team": "POR",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Ja Morant",
+      "team": "POR",
       "status": "Out"
     },
     {
