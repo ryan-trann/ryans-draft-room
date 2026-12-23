@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-23T01:23:34.860Z",
-  "count": 118,
+  "updatedAt": "2026-12-23T09:58:10.368Z",
+  "count": 117,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -95,17 +95,7 @@
       "status": "Out"
     },
     {
-      "name": "Naji Marshall",
-      "team": "DAL",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Jett Howard",
-      "team": "DAL",
-      "status": "Out"
-    },
-    {
-      "name": "Sergio de Larrea",
       "team": "DAL",
       "status": "Out"
     },
@@ -145,9 +135,9 @@
       "status": "Out"
     },
     {
-      "name": "Charles Bassey",
+      "name": "De'Anthony Melton",
       "team": "GSW",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Al Horford",
@@ -161,16 +151,6 @@
     },
     {
       "name": "Stephen Curry",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
-      "name": "Gary Payton II",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "De'Anthony Melton",
       "team": "GSW",
       "status": "Out"
     },
@@ -520,9 +500,24 @@
       "status": "Out"
     },
     {
+      "name": "Leaky Black",
+      "team": "SAC",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Domantas Sabonis",
+      "team": "SAC",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Keegan Murray",
       "team": "SAC",
       "status": "Out"
+    },
+    {
+      "name": "Daeqwon Plowden",
+      "team": "SAC",
+      "status": "Day-To-Day"
     },
     {
       "name": "Ben Simmons",
