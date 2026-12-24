@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-24T10:21:45.594Z",
+  "updatedAt": "2026-12-24T18:43:53.932Z",
   "count": 108,
   "players": [
     {
@@ -195,6 +195,11 @@
       "status": "Out"
     },
     {
+      "name": "Darius Garland",
+      "team": "LAC",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Keaton Wagler",
       "team": "LAC",
       "status": "Out"
@@ -281,11 +286,6 @@
     },
     {
       "name": "Anthony Edwards",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
-      "name": "Donte DiVincenzo",
       "team": "MIN",
       "status": "Out"
     },
