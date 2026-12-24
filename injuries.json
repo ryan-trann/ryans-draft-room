@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-24T01:28:17.962Z",
+  "updatedAt": "2026-12-24T10:21:45.594Z",
   "count": 108,
   "players": [
     {
@@ -45,6 +45,16 @@
       "status": "Out"
     },
     {
+      "name": "Coby White",
+      "team": "CHA",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Grayson Allen",
+      "team": "CHA",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Moussa Diabate",
       "team": "CHA",
       "status": "Out"
@@ -85,12 +95,17 @@
       "status": "Out"
     },
     {
-      "name": "Tobi Lawal",
+      "name": "Tarik Biberovic",
       "team": "DAL",
       "status": "Out"
     },
     {
-      "name": "Tarik Biberovic",
+      "name": "Naji Marshall",
+      "team": "DAL",
+      "status": "Out"
+    },
+    {
+      "name": "Tobi Lawal",
       "team": "DAL",
       "status": "Out"
     },
@@ -98,11 +113,6 @@
       "name": "Jett Howard",
       "team": "DAL",
       "status": "Out"
-    },
-    {
-      "name": "Naji Marshall",
-      "team": "DAL",
-      "status": "Day-To-Day"
     },
     {
       "name": "Kyrie Irving",
@@ -140,24 +150,9 @@
       "status": "Out"
     },
     {
-      "name": "Charles Bassey",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "De'Anthony Melton",
       "team": "GSW",
       "status": "Out"
-    },
-    {
-      "name": "Draymond Green",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
-      "name": "Stephen Curry",
-      "team": "GSW",
-      "status": "Day-To-Day"
     },
     {
       "name": "Moses Moody",
@@ -200,12 +195,12 @@
       "status": "Out"
     },
     {
-      "name": "Isaiah Jackson",
+      "name": "Keaton Wagler",
       "team": "LAC",
       "status": "Out"
     },
     {
-      "name": "Keaton Wagler",
+      "name": "Isaiah Jackson",
       "team": "LAC",
       "status": "Out"
     },
@@ -218,6 +213,11 @@
       "name": "Jordan Miller",
       "team": "LAC",
       "status": "Out"
+    },
+    {
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Quinten Post",
