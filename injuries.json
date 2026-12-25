@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-24T18:43:53.932Z",
-  "count": 108,
+  "updatedAt": "2026-12-25T01:19:38.574Z",
+  "count": 114,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -130,7 +130,17 @@
       "status": "Out"
     },
     {
+      "name": "Spencer Jones",
+      "team": "DEN",
+      "status": "Out"
+    },
+    {
       "name": "Trevon Brazile",
+      "team": "DEN",
+      "status": "Out"
+    },
+    {
+      "name": "DeMar DeRozan",
       "team": "DEN",
       "status": "Out"
     },
@@ -153,6 +163,16 @@
       "name": "De'Anthony Melton",
       "team": "GSW",
       "status": "Out"
+    },
+    {
+      "name": "Draymond Green",
+      "team": "GSW",
+      "status": "Out"
+    },
+    {
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "status": "Day-To-Day"
     },
     {
       "name": "Moses Moody",
@@ -222,7 +242,7 @@
     {
       "name": "Luka Doncic",
       "team": "LAL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Quinten Post",
@@ -280,17 +300,32 @@
       "status": "Out"
     },
     {
+      "name": "Donte DiVincenzo",
+      "team": "MIN",
+      "status": "Out"
+    },
+    {
       "name": "Terrence Shannon Jr.",
       "team": "MIN",
       "status": "Out"
     },
     {
-      "name": "Anthony Edwards",
+      "name": "Bones Hyland",
       "team": "MIN",
       "status": "Out"
     },
     {
       "name": "Joan Beringer",
+      "team": "MIN",
+      "status": "Out"
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "team": "MIN",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Anthony Edwards",
       "team": "MIN",
       "status": "Out"
     },
@@ -320,22 +355,17 @@
       "status": "Out"
     },
     {
-      "name": "Mohamed Diawara",
-      "team": "NYK",
-      "status": "Out"
-    },
-    {
       "name": "Jordan Clarkson",
       "team": "NYK",
       "status": "Out"
     },
     {
-      "name": "Jaylin Williams",
-      "team": "OKC",
+      "name": "Mohamed Diawara",
+      "team": "NYK",
       "status": "Out"
     },
     {
-      "name": "Alex Caruso",
+      "name": "Jaylin Williams",
       "team": "OKC",
       "status": "Out"
     },
@@ -402,7 +432,7 @@
     {
       "name": "LeBron James",
       "team": "PHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Joel Embiid",
