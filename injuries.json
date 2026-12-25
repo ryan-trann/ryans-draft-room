@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-25T10:30:13.968Z",
-  "count": 115,
+  "updatedAt": "2026-12-25T18:42:53.753Z",
+  "count": 114,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -45,6 +45,11 @@
       "status": "Out"
     },
     {
+      "name": "Moussa Diabate",
+      "team": "CHA",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Coby White",
       "team": "CHA",
       "status": "Day-To-Day"
@@ -55,24 +60,19 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Moussa Diabate",
-      "team": "CHA",
-      "status": "Out"
-    },
-    {
       "name": "Kon Knueppel",
       "team": "CHA",
       "status": "Out"
     },
     {
-      "name": "Patrick Williams",
-      "team": "CHI",
-      "status": "Out"
-    },
-    {
       "name": "Noa Essengue",
       "team": "CHI",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Patrick Williams",
+      "team": "CHI",
+      "status": "Day-To-Day"
     },
     {
       "name": "Caleb Wilson",
@@ -95,17 +95,17 @@
       "status": "Out"
     },
     {
-      "name": "Tarik Biberovic",
+      "name": "Tobi Lawal",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Naji Marshall",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Tobi Lawal",
+      "name": "Tarik Biberovic",
       "team": "DAL",
       "status": "Out"
     },
@@ -197,7 +197,7 @@
     {
       "name": "Braden Smith",
       "team": "IND",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tyrese Haliburton",
@@ -215,19 +215,19 @@
       "status": "Out"
     },
     {
-      "name": "Darius Garland",
+      "name": "Isaiah Jackson",
       "team": "LAC",
       "status": "Day-To-Day"
     },
     {
       "name": "Keaton Wagler",
       "team": "LAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Isaiah Jackson",
+      "name": "Darius Garland",
       "team": "LAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Bradley Beal",
@@ -332,7 +332,7 @@
     {
       "name": "Zion Williamson",
       "team": "NOP",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Karlo Matkovic",
@@ -351,11 +351,6 @@
     },
     {
       "name": "Landry Shamet",
-      "team": "NYK",
-      "status": "Out"
-    },
-    {
-      "name": "Jordan Clarkson",
       "team": "NYK",
       "status": "Out"
     },
@@ -397,7 +392,7 @@
     {
       "name": "Jase Richardson",
       "team": "ORL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Franz Wagner",
@@ -430,6 +425,11 @@
       "status": "Out"
     },
     {
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "status": "Out"
+    },
+    {
       "name": "Adem Bona",
       "team": "PHI",
       "status": "Day-To-Day"
@@ -438,11 +438,6 @@
       "name": "LeBron James",
       "team": "PHI",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "Out"
     },
     {
       "name": "Ariel Hukporti",
@@ -472,7 +467,7 @@
     {
       "name": "Ja Morant",
       "team": "POR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Damian Lillard",
@@ -527,7 +522,7 @@
     {
       "name": "Jamison Battle",
       "team": "TOR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Jakob Poeltl",
@@ -562,7 +557,7 @@
     {
       "name": "Anthony Davis",
       "team": "WAS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tristan Vukcevic",
