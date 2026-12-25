@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-25T01:19:38.574Z",
-  "count": 114,
+  "updatedAt": "2026-12-25T10:30:13.968Z",
+  "count": 115,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -428,6 +428,11 @@
       "name": "Izaiyah Nelson",
       "team": "ORL",
       "status": "Out"
+    },
+    {
+      "name": "Adem Bona",
+      "team": "PHI",
+      "status": "Day-To-Day"
     },
     {
       "name": "LeBron James",
