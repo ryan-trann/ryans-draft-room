@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-26T01:10:29.747Z",
-  "count": 113,
+  "updatedAt": "2026-12-26T09:57:24.069Z",
+  "count": 110,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -170,16 +170,6 @@
       "status": "Out"
     },
     {
-      "name": "Draymond Green",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
-      "name": "Stephen Curry",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Moses Moody",
       "team": "GSW",
       "status": "Out"
@@ -200,11 +190,6 @@
       "status": "Out"
     },
     {
-      "name": "Braden Smith",
-      "team": "IND",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Tyrese Haliburton",
       "team": "IND",
       "status": "Out"
@@ -220,19 +205,14 @@
       "status": "Out"
     },
     {
-      "name": "Isaiah Jackson",
-      "team": "LAC",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Keaton Wagler",
-      "team": "LAC",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Darius Garland",
       "team": "LAC",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "name": "Isaiah Jackson",
+      "team": "LAC",
+      "status": "Out"
     },
     {
       "name": "Bradley Beal",
@@ -307,17 +287,22 @@
     {
       "name": "Jonathan Kuminga",
       "team": "MIN",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jaylen Clark",
+      "team": "MIN",
+      "status": "Day-To-Day"
     },
     {
       "name": "Terrence Shannon Jr.",
       "team": "MIN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Bones Hyland",
       "team": "MIN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Joan Beringer",
