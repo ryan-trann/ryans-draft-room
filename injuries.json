@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-26T09:57:24.069Z",
-  "count": 110,
+  "updatedAt": "2026-12-26T17:39:58.931Z",
+  "count": 111,
   "players": [
     {
       "name": "Aaron Wiggins",
@@ -37,7 +37,7 @@
     {
       "name": "Amari Williams",
       "team": "BOS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Nolan Traore",
@@ -132,7 +132,7 @@
     {
       "name": "Rui Hachimura",
       "team": "DEN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Spencer Jones",
@@ -187,7 +187,7 @@
     {
       "name": "Jabari Smith Jr.",
       "team": "HOU",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tyrese Haliburton",
@@ -227,7 +227,7 @@
     {
       "name": "Luka Doncic",
       "team": "LAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Quinten Post",
@@ -262,7 +262,7 @@
     {
       "name": "Nate Ament",
       "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tyler Herro",
@@ -372,7 +372,7 @@
     {
       "name": "Jase Richardson",
       "team": "ORL",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Franz Wagner",
@@ -450,12 +450,12 @@
       "status": "Out"
     },
     {
-      "name": "Keegan Murray",
+      "name": "Leaky Black",
       "team": "SAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Leaky Black",
+      "name": "Keegan Murray",
       "team": "SAC",
       "status": "Out"
     },
@@ -530,14 +530,19 @@
       "status": "Out"
     },
     {
-      "name": "Anthony Davis",
+      "name": "Deandre Ayton",
       "team": "WAS",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Kyshawn George",
       "team": "WAS",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "name": "Anthony Davis",
+      "team": "WAS",
+      "status": "Out"
     },
     {
       "name": "Tristan Vukcevic",
