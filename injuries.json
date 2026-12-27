@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-27T05:44:17.402Z",
+  "updatedAt": "2026-12-27T13:15:16.368Z",
   "count": 111,
   "players": [
     {
@@ -65,12 +65,12 @@
       "status": "Out"
     },
     {
-      "name": "Jalen Smith",
+      "name": "Patrick Williams",
       "team": "CHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Patrick Williams",
+      "name": "Jalen Smith",
       "team": "CHI",
       "status": "Out"
     },
@@ -87,7 +87,7 @@
     {
       "name": "Tobi Lawal",
       "team": "DAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kyrie Irving",
@@ -132,7 +132,7 @@
     {
       "name": "John Collins",
       "team": "DET",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Cade Cunningham",
@@ -197,7 +197,7 @@
     {
       "name": "Darius Garland",
       "team": "LAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Isaiah Jackson",
@@ -380,14 +380,14 @@
       "status": "Out"
     },
     {
-      "name": "Kevin Porter Jr.",
-      "team": "ORL",
-      "status": "Out"
-    },
-    {
       "name": "Jase Richardson",
       "team": "ORL",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Kevin Porter Jr.",
+      "team": "ORL",
+      "status": "Day-To-Day"
     },
     {
       "name": "Franz Wagner",
