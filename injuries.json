@@ -1,9 +1,14 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-29T07:05:46.768Z",
-  "count": 113,
+  "updatedAt": "2026-12-29T17:15:21.726Z",
+  "count": 114,
   "players": [
+    {
+      "name": "CJ McCollum",
+      "team": "ATL",
+      "status": "Out"
+    },
     {
       "name": "Mouhamed Gueye",
       "team": "ATL",
@@ -23,11 +28,6 @@
       "name": "Corey Kispert",
       "team": "ATL",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "CJ McCollum",
-      "team": "ATL",
-      "status": "Out"
     },
     {
       "name": "Asa Newell",
@@ -63,6 +63,11 @@
       "name": "Kon Knueppel",
       "team": "CHA",
       "status": "Out"
+    },
+    {
+      "name": "Zach Collins",
+      "team": "CHI",
+      "status": "Day-To-Day"
     },
     {
       "name": "Nic Claxton",
@@ -155,27 +160,27 @@
       "status": "Out"
     },
     {
-      "name": "Will Richard",
+      "name": "Draymond Green",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Al Horford",
+      "team": "GSW",
+      "status": "Day-To-Day"
     },
     {
       "name": "Stephen Curry",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Draymond Green",
+      "name": "Will Richard",
       "team": "GSW",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "De'Anthony Melton",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
-      "name": "Al Horford",
       "team": "GSW",
       "status": "Out"
     },
@@ -305,17 +310,17 @@
       "status": "Out"
     },
     {
+      "name": "Jaylen Clark",
+      "team": "MIN",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Jonathan Kuminga",
       "team": "MIN",
       "status": "Out"
     },
     {
       "name": "Joan Beringer",
-      "team": "MIN",
-      "status": "Out"
-    },
-    {
-      "name": "Jaylen Clark",
       "team": "MIN",
       "status": "Out"
     },
