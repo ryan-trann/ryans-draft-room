@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-29T23:37:25.761Z",
-  "count": 111,
+  "updatedAt": "2026-12-30T06:24:25.248Z",
+  "count": 104,
   "players": [
     {
       "name": "Mouhamed Gueye",
@@ -135,27 +135,22 @@
       "status": "Out"
     },
     {
-      "name": "Anthony Davis",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
-      "name": "Al Horford",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Stephen Curry",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Will Richard",
       "team": "GSW",
       "status": "Day-To-Day"
     },
     {
       "name": "De'Anthony Melton",
+      "team": "GSW",
+      "status": "Out"
+    },
+    {
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "status": "Out"
+    },
+    {
+      "name": "Anthony Davis",
       "team": "GSW",
       "status": "Out"
     },
@@ -167,7 +162,7 @@
     {
       "name": "Tari Eason",
       "team": "HOU",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Tyrese Haliburton",
@@ -200,24 +195,19 @@
       "status": "Out"
     },
     {
-      "name": "Luka Doncic",
-      "team": "LAL",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Cameron Carr",
       "team": "LAL",
+      "status": "Out"
+    },
+    {
+      "name": "Kris Murray",
+      "team": "MEM",
       "status": "Out"
     },
     {
       "name": "Quinten Post",
       "team": "MEM",
       "status": "Out"
-    },
-    {
-      "name": "Kris Murray",
-      "team": "MEM",
-      "status": "Day-To-Day"
     },
     {
       "name": "Karim Lopez",
@@ -247,15 +237,15 @@
     {
       "name": "Ryan Rollins",
       "team": "MIL",
-      "status": "Out"
-    },
-    {
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kyle Kuzma",
+      "team": "MIL",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jaime Jaquez Jr.",
       "team": "MIL",
       "status": "Out"
     },
@@ -382,16 +372,6 @@
     {
       "name": "Jaylen Brown",
       "team": "PHI",
-      "status": "Out"
-    },
-    {
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "LeBron James",
-      "team": "PHI",
       "status": "Day-To-Day"
     },
     {
@@ -415,11 +395,6 @@
       "status": "Out"
     },
     {
-      "name": "Donovan Clingan",
-      "team": "POR",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Vit Krejci",
       "team": "POR",
       "status": "Out"
@@ -428,6 +403,11 @@
       "name": "Shaedon Sharpe",
       "team": "POR",
       "status": "Out"
+    },
+    {
+      "name": "Gabe Vincent",
+      "team": "SAC",
+      "status": "Day-To-Day"
     },
     {
       "name": "Leaky Black",
@@ -443,16 +423,6 @@
       "name": "Ben Simmons",
       "team": "SAC",
       "status": "Out"
-    },
-    {
-      "name": "Jordan McLaughlin",
-      "team": "SAS",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Victor Wembanyama",
-      "team": "SAS",
-      "status": "Day-To-Day"
     },
     {
       "name": "Maliq Brown",
@@ -502,12 +472,7 @@
     {
       "name": "Jusuf Nurkic",
       "team": "UTA",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Josh Okogie",
-      "team": "UTA",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "name": "Josh Green",
