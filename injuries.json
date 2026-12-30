@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-30T06:24:25.248Z",
-  "count": 104,
+  "updatedAt": "2026-12-30T16:59:40.335Z",
+  "count": 108,
   "players": [
     {
       "name": "Mouhamed Gueye",
@@ -65,6 +65,11 @@
       "status": "Out"
     },
     {
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Tobi Lawal",
       "team": "DAL",
       "status": "Out"
@@ -108,6 +113,11 @@
       "name": "Spencer Jones",
       "team": "DEN",
       "status": "Out"
+    },
+    {
+      "name": "Ugonna Onyenso",
+      "team": "DET",
+      "status": "Day-To-Day"
     },
     {
       "name": "Tolu Smith",
@@ -162,7 +172,7 @@
     {
       "name": "Tari Eason",
       "team": "HOU",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Tyrese Haliburton",
@@ -197,12 +207,12 @@
     {
       "name": "Cameron Carr",
       "team": "LAL",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Kris Murray",
       "team": "MEM",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Quinten Post",
@@ -340,6 +350,11 @@
       "status": "Out"
     },
     {
+      "name": "Noah Penda",
+      "team": "ORL",
+      "status": "Out"
+    },
+    {
       "name": "Jonathan Isaac",
       "team": "ORL",
       "status": "Out"
@@ -356,11 +371,6 @@
     },
     {
       "name": "Goga Bitadze",
-      "team": "ORL",
-      "status": "Out"
-    },
-    {
-      "name": "Noah Penda",
       "team": "ORL",
       "status": "Out"
     },
@@ -393,6 +403,11 @@
       "name": "Mark Williams",
       "team": "PHX",
       "status": "Out"
+    },
+    {
+      "name": "Chris Youngblood",
+      "team": "POR",
+      "status": "Day-To-Day"
     },
     {
       "name": "Vit Krejci",
@@ -483,6 +498,11 @@
       "name": "Darryn Peterson",
       "team": "UTA",
       "status": "Out"
+    },
+    {
+      "name": "Felix Okpara",
+      "team": "WAS",
+      "status": "Day-To-Day"
     },
     {
       "name": "Kyshawn George",
