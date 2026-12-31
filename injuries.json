@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-30T23:37:47.403Z",
-  "count": 113,
+  "updatedAt": "2026-12-31T06:19:52.718Z",
+  "count": 114,
   "players": [
     {
       "name": "Mouhamed Gueye",
@@ -32,7 +32,7 @@
     {
       "name": "Devin Carter",
       "team": "BOS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Nolan Traore",
@@ -140,7 +140,17 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Will Richard",
+      "name": "Anthony Davis",
+      "team": "GSW",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Brandin Podziemski",
       "team": "GSW",
       "status": "Day-To-Day"
     },
@@ -150,19 +160,14 @@
       "status": "Out"
     },
     {
-      "name": "Stephen Curry",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
-      "name": "Anthony Davis",
-      "team": "GSW",
-      "status": "Out"
-    },
-    {
       "name": "Jimmy Butler III",
       "team": "GSW",
       "status": "Out"
+    },
+    {
+      "name": "Fred VanVleet",
+      "team": "HOU",
+      "status": "Day-To-Day"
     },
     {
       "name": "Tari Eason",
@@ -170,19 +175,9 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Fred VanVleet",
-      "team": "HOU",
-      "status": "Out"
-    },
-    {
-      "name": "Alperen Sengun",
-      "team": "HOU",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Kevin Durant",
       "team": "HOU",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Julian Phillips",
@@ -322,11 +317,16 @@
     {
       "name": "Michael Porter Jr.",
       "team": "NOP",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Saddiq Bey",
       "team": "NOP",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Miles McBride",
+      "team": "NYK",
       "status": "Out"
     },
     {
@@ -335,14 +335,14 @@
       "status": "Out"
     },
     {
-      "name": "Miles McBride",
-      "team": "NYK",
-      "status": "Out"
-    },
-    {
       "name": "Tyler Nickel",
       "team": "NYK",
       "status": "Day-To-Day"
+    },
+    {
+      "name": "Chet Holmgren",
+      "team": "OKC",
+      "status": "Out"
     },
     {
       "name": "Ajay Mitchell",
@@ -361,11 +361,6 @@
     },
     {
       "name": "Cason Wallace",
-      "team": "OKC",
-      "status": "Out"
-    },
-    {
-      "name": "Chet Holmgren",
       "team": "OKC",
       "status": "Out"
     },
@@ -400,14 +395,19 @@
       "status": "Out"
     },
     {
-      "name": "Joel Embiid",
+      "name": "VJ Edgecombe",
       "team": "PHI",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "LeBron James",
       "team": "PHI",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "status": "Day-To-Day"
     },
     {
       "name": "Ariel Hukporti",
@@ -415,12 +415,12 @@
       "status": "Out"
     },
     {
-      "name": "Dillon Brooks",
+      "name": "Koa Peat",
       "team": "PHX",
       "status": "Out"
     },
     {
-      "name": "Koa Peat",
+      "name": "Dillon Brooks",
       "team": "PHX",
       "status": "Out"
     },
@@ -445,14 +445,19 @@
       "status": "Out"
     },
     {
-      "name": "Gabe Vincent",
-      "team": "SAC",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Leaky Black",
       "team": "SAC",
       "status": "Out"
+    },
+    {
+      "name": "Gabe Vincent",
+      "team": "SAC",
+      "status": "Out"
+    },
+    {
+      "name": "De'Andre Hunter",
+      "team": "SAC",
+      "status": "Day-To-Day"
     },
     {
       "name": "Keegan Murray",
@@ -465,17 +470,7 @@
       "status": "Out"
     },
     {
-      "name": "Maliq Brown",
-      "team": "SAS",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Jayden Quaintance",
-      "team": "SAS",
-      "status": "Out"
-    },
-    {
-      "name": "De'Aaron Fox",
       "team": "SAS",
       "status": "Out"
     },
@@ -485,9 +480,19 @@
       "status": "Out"
     },
     {
+      "name": "Maliq Brown",
+      "team": "SAS",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "De'Aaron Fox",
+      "team": "SAS",
+      "status": "Out"
+    },
+    {
       "name": "Immanuel Quickley",
       "team": "TOR",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Scottie Barnes",
@@ -525,12 +530,12 @@
       "status": "Out"
     },
     {
-      "name": "Draymond Green",
+      "name": "Will Riley",
       "team": "WAS",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Will Riley",
+      "name": "Draymond Green",
       "team": "WAS",
       "status": "Out"
     },
