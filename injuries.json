@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-31T06:19:52.718Z",
-  "count": 114,
+  "updatedAt": "2026-12-31T17:11:41.222Z",
+  "count": 119,
   "players": [
     {
       "name": "Mouhamed Gueye",
@@ -40,6 +40,11 @@
       "status": "Out"
     },
     {
+      "name": "Grant Williams",
+      "team": "CHA",
+      "status": "Out"
+    },
+    {
       "name": "Kon Knueppel",
       "team": "CHA",
       "status": "Out"
@@ -48,6 +53,11 @@
       "name": "Coby White",
       "team": "CHA",
       "status": "Out"
+    },
+    {
+      "name": "Tobe Awaka",
+      "team": "CHI",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jalen Smith",
@@ -65,14 +75,14 @@
       "status": "Out"
     },
     {
-      "name": "Dereck Lively II",
-      "team": "DAL",
-      "status": "Out"
-    },
-    {
       "name": "Cooper Flagg",
       "team": "DAL",
       "status": "Day-To-Day"
+    },
+    {
+      "name": "Dereck Lively II",
+      "team": "DAL",
+      "status": "Out"
     },
     {
       "name": "Tobi Lawal",
@@ -182,6 +192,11 @@
     {
       "name": "Julian Phillips",
       "team": "HOU",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "T.J. McConnell",
+      "team": "IND",
       "status": "Day-To-Day"
     },
     {
@@ -508,6 +523,16 @@
       "name": "Kawhi Leonard",
       "team": "TOR",
       "status": "Out"
+    },
+    {
+      "name": "Chucky Hepburn",
+      "team": "UTA",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Harrison Ingram",
+      "team": "UTA",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jaxson Hayes",
