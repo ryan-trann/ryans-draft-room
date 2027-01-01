@@ -1,8 +1,8 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2026-12-31T23:36:18.793Z",
-  "count": 123,
+  "updatedAt": "2027-01-01T06:53:33.484Z",
+  "count": 126,
   "players": [
     {
       "name": "Jock Landale",
@@ -35,7 +35,17 @@
       "status": "Out"
     },
     {
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Devin Carter",
+      "team": "BOS",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jayson Tatum",
       "team": "BOS",
       "status": "Day-To-Day"
     },
@@ -120,12 +130,12 @@
       "status": "Out"
     },
     {
-      "name": "Rui Hachimura",
+      "name": "Derrick Jones Jr.",
       "team": "DEN",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
-      "name": "Derrick Jones Jr.",
+      "name": "Rui Hachimura",
       "team": "DEN",
       "status": "Out"
     },
@@ -330,17 +340,7 @@
       "status": "Out"
     },
     {
-      "name": "Herbert Jones",
-      "team": "NOP",
-      "status": "Day-To-Day"
-    },
-    {
       "name": "Zion Williamson",
-      "team": "NOP",
-      "status": "Out"
-    },
-    {
-      "name": "Saddiq Bey",
       "team": "NOP",
       "status": "Day-To-Day"
     },
@@ -350,19 +350,24 @@
       "status": "Day-To-Day"
     },
     {
-      "name": "Landry Shamet",
-      "team": "NYK",
-      "status": "Out"
-    },
-    {
-      "name": "Jalen Brunson",
-      "team": "NYK",
+      "name": "Herbert Jones",
+      "team": "NOP",
       "status": "Day-To-Day"
     },
     {
       "name": "OG Anunoby",
       "team": "NYK",
-      "status": "Out"
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Landry Shamet",
+      "team": "NYK",
+      "status": "Day-To-Day"
+    },
+    {
+      "name": "Jordan Clarkson",
+      "team": "NYK",
+      "status": "Day-To-Day"
     },
     {
       "name": "Miles McBride",
@@ -450,6 +455,11 @@
       "status": "Out"
     },
     {
+      "name": "Dejounte Murray",
+      "team": "PHX",
+      "status": "Day-To-Day"
+    },
+    {
       "name": "Koa Peat",
       "team": "PHX",
       "status": "Out"
@@ -482,7 +492,7 @@
     {
       "name": "De'Andre Hunter",
       "team": "SAC",
-      "status": "Out"
+      "status": "Day-To-Day"
     },
     {
       "name": "Leaky Black",
@@ -545,6 +555,26 @@
       "status": "Out"
     },
     {
+      "name": "Josh Green",
+      "team": "UTA",
+      "status": "Out"
+    },
+    {
+      "name": "Ace Bailey",
+      "team": "UTA",
+      "status": "Out"
+    },
+    {
+      "name": "Jaxson Hayes",
+      "team": "UTA",
+      "status": "Out"
+    },
+    {
+      "name": "Jusuf Nurkic",
+      "team": "UTA",
+      "status": "Out"
+    },
+    {
       "name": "Chucky Hepburn",
       "team": "UTA",
       "status": "Day-To-Day"
@@ -553,21 +583,6 @@
       "name": "Harrison Ingram",
       "team": "UTA",
       "status": "Day-To-Day"
-    },
-    {
-      "name": "Jaxson Hayes",
-      "team": "UTA",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Jusuf Nurkic",
-      "team": "UTA",
-      "status": "Out"
-    },
-    {
-      "name": "Josh Green",
-      "team": "UTA",
-      "status": "Out"
     },
     {
       "name": "Darryn Peterson",
