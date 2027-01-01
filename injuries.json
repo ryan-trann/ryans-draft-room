@@ -1,7 +1,7 @@
 {
   "source": "ESPN NBA injuries",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "updatedAt": "2027-01-01T06:53:33.484Z",
+  "updatedAt": "2027-01-01T17:23:46.008Z",
   "count": 126,
   "players": [
     {
@@ -78,6 +78,11 @@
       "name": "Jalen Smith",
       "team": "CHI",
       "status": "Out"
+    },
+    {
+      "name": "Ernest Udeh Jr.",
+      "team": "CLE",
+      "status": "Day-To-Day"
     },
     {
       "name": "Jaylon Tyson",
@@ -176,11 +181,6 @@
     },
     {
       "name": "Gary Payton II",
-      "team": "GSW",
-      "status": "Day-To-Day"
-    },
-    {
-      "name": "Anthony Davis",
       "team": "GSW",
       "status": "Day-To-Day"
     },
